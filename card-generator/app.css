@@ -1717,7 +1717,7 @@ p {
         flex: none;
     }
 
-    .print-card-pair>.card-back {
+    .print-card-pair>.spell-card+.spell-card {
         border-left: .15mm dashed #69726d;
     }
 

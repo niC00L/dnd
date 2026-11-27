@@ -1191,15 +1191,16 @@ function renderPrintPages() {
         page.classList.toggle("print-page-fold", mode === "fold");
         const batch = selected.slice(start, start + cardsPerPage);
         batch.forEach(({ spell, part }, index) => {
+            const front = mode !== "none" && isEquipment(spell) ? buildBack(spell, part) : buildCard(spell, part);
             if (mode === "fold") {
                 const pair = document.createElement("div");
                 pair.className = "print-card-pair";
                 pair.style.gridColumn = String(index % pairsPerRow + 1);
                 pair.style.gridRow = String(Math.floor(index / pairsPerRow) + 1);
-                pair.append(buildCard(spell, part), buildBack(spell, part));
+                pair.append(front, isEquipment(spell) ? buildCard(spell, part) : buildBack(spell, part));
                 page.append(pair);
             } else {
-                page.append(buildCard(spell, part));
+                page.append(front);
             }
         });
         elements.printRoot.append(page);
@@ -1208,7 +1209,7 @@ function renderPrintPages() {
             backPage.className = "print-page print-page-backs";
             backPage.setAttribute("aria-label", `Backs for ${page.getAttribute("aria-label")}`);
             batch.forEach(({ spell, part }, index) => {
-                const back = buildBack(spell, part);
+                const back = isEquipment(spell) ? buildCard(spell, part) : buildBack(spell, part);
                 back.style.gridColumn = String(columns - index % columns);
                 back.style.gridRow = String(Math.floor(index / columns) + 1);
                 backPage.append(back);

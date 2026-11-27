@@ -71,12 +71,18 @@ function equipmentCategory(card) {
     return card.weapon_type || card.category;
 }
 
+function equipmentDamage(card) {
+    if (!card.damage_roll) return "See text";
+    const versatile = /(?:^|,)\s*Versatile\s*\(\s*([^()]+?)\s*\)/i.exec(card.properties);
+    return versatile ? `${card.damage_roll} (${versatile[1]})` : card.damage_roll;
+}
+
 function equipmentStats(card) {
     return card.kind === "weapon"
         ? [
             ["DMG Type", card.damage_types.map(titleCase).join(", ") || "See text"],
             ["Ability", card.damage_roll ? equipmentAbility(card) : "See text"],
-            ["DMG", card.damage_roll || "See text"],
+            ["DMG", equipmentDamage(card)],
             ["Properties", card.properties || "None"],
             ["Weight", card.weight || "Not listed"],
             ["Cost", card.cost || "Not listed"]
@@ -155,7 +161,7 @@ function buildEquipmentCard(card, part) {
     const damage = element.querySelector(".equipment-damage");
     damage.querySelector("span").textContent = card.kind === "weapon" ? card.damage_types.map(titleCase).join(" / ") || "Damage" : card.armor_class ? "Armor Class" : card.rarity;
     damage.querySelector("strong").textContent = card.kind === "weapon"
-        ? card.damage_roll ? `${card.damage_roll} +${equipmentAbility(card)}` : "See text"
+        ? card.damage_roll ? `${equipmentDamage(card)} +${equipmentAbility(card)}` : "See text"
         : card.armor_class || (card.attunement ? "Attunement" : card.category);
     if (card.kind !== "weapon" && card.armor_class) {
         damage.classList.add("equipment-armor-class");

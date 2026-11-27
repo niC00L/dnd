@@ -489,6 +489,50 @@ test("Continuation cards keep their corresponding backs across page boundaries",
     assert.equal(pages[3].children[0].part.continuation, true);
 });
 
+for (const size of ["half", "standard"]) {
+    for (const mode of ["none", "fold", "duplex"]) {
+        test(`${size} / ${mode}: equipment print sides match spell rules and artwork placement`, () => {
+            const context = app(size, mode);
+            const capacity = context.cardSizeSettings().cardsPerPage;
+            selectCards(context, capacity - 1);
+            for (const kind of ["weapon", "item"]) {
+                context.state.selected.set(kind, {
+                    key: kind, kind,
+                    parts: [{ continuation: false }, { continuation: true }]
+                });
+            }
+            context.renderPrintPages();
+            const entries = [];
+            const pages = context.printRoot.children;
+            for (let index = 0; index < pages.length; index += mode === "duplex" ? 2 : 1) {
+                pages[index].children.forEach((card, position) => {
+                    const first = mode === "fold" ? card.children[0] : card;
+                    const equipment = ["weapon", "item"].includes(first.key);
+                    assert.equal(first.tag, equipment && mode !== "none" ? "back" : "front");
+                    entries.push(first);
+                    if (mode !== "none") {
+                        const second = mode === "fold" ? card.children[1] : pages[index + 1].children[position];
+                        assert.equal(second.tag, equipment ? "front" : "back");
+                        assert.equal(second.key, first.key);
+                        assert.equal(second.part, first.part);
+                        if (mode === "duplex") {
+                            assert.equal(second.style.gridColumn,
+                                String(context.cardSizeSettings().columns - position % context.cardSizeSettings().columns));
+                        }
+                    }
+                });
+            }
+            assert.deepEqual(entries.slice(-4).map(card => [card.key, card.part.continuation]),
+                [["weapon", false], ["weapon", true], ["item", false], ["item", true]]);
+        });
+    }
+}
+
+test("Fold print seam applies to the second card regardless of its template", () => {
+    const css = readFileSync(join(__dirname, "app.css"), "utf8").split("@media print")[1];
+    assert.match(css, /\.print-card-pair\s*>\s*\.spell-card\s*\+\s*\.spell-card\s*\{\s*border-left:\s*\.15mm dashed #69726d;/);
+});
+
 test("Rendering twice replaces pages and empty selections produce no pages", () => {
     const context = app("half", "duplex");
     selectCards(context, 1);
@@ -797,7 +841,7 @@ test("Sword of Xenu's glory loads as a relic with longsword stats, constant ligh
     assert.equal(front.dataset.rarity, "artifact");
     assert.equal(back.dataset.rarity, "artifact");
     assert.equal(front.querySelector(".equipment-illustration").src, equipmentImage(sword));
-    assert.equal(front.querySelector(".equipment-damage").querySelector("strong").textContent, "1d8 +STR");
+    assert.equal(front.querySelector(".equipment-damage").querySelector("strong").textContent, "1d8 (1d10) +STR");
 });
 
 test("Equipment loading rejects invalid custom data and duplicate keys, but accepts an empty custom library", async () => {
@@ -869,6 +913,29 @@ test("New item cutouts cover base items and enchanted armor without overriding u
         const card = { name, image: "armor" };
         assert.equal(equipmentImage(card), `./img/equipment/${path}.png`, name);
         assert.equal(equipmentImage({ ...card, image_data: "custom-upload" }), "custom-upload");
+    }
+});
+
+test("Weapon damage includes versatile dice on both sides without changing properties", () => {
+    const { buildEquipmentCard, buildEquipmentBack, equipmentStats } = app();
+    const source = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"))
+        .find(card => card.name === "Longsword");
+    const part = { description: source.desc, continuation: false };
+    for (const [damage_roll, properties, expected] of [
+        ["1d8", "Versatile (1d10)", "1d8 (1d10)"],
+        ["1d6", "Thrown (Range 20/60), versatile ( 1d8 )", "1d6 (1d8)"],
+        ["1d8", "Thrown (Range 20/60)", "1d8"],
+        ["1d8", "Versatile", "1d8"],
+        ["", "Versatile (1d10)", "See text"]
+    ]) {
+        const card = { ...source, damage_roll, properties };
+        assert.equal(equipmentStats(card).find(([label]) => label === "DMG")[1], expected);
+        assert.equal(equipmentStats(card).find(([label]) => label === "Properties")[1], properties);
+        const front = buildEquipmentCard(card, part);
+        assert.equal(front.querySelector(".equipment-damage").querySelector("strong").textContent,
+            damage_roll ? `${expected} +STR` : expected);
+        const back = buildEquipmentBack(card, part);
+        assert.equal(back.querySelector(".equipment-back-stats").children[2].children[1].textContent, expected);
     }
 });
 

@@ -104,12 +104,17 @@ to extract only the illustrations used by this app.
 
 Equipment cards follow the supplied dagger template: artwork, weight, a price
 coin, and compact combat details on the front; stats and rules text on the back.
+Versatile weapons include their two-handed damage in parentheses in both damage
+displays (for example, `1d8 (1d10)`), while retaining the Versatile property.
 Front armor badges abbreviate Dexterity formulas (for example, `13+DEX` with
 a smaller `(MAX 2)` line). Back stats retain the full armor-class wording.
 Long equipment names wrap into balanced lines, with the front title kept clear
 of the weight and price icons.
 Enable **Fold and glue** or **Double-sided** to include the equipment rules text
 when printing. Long descriptions continue on additional matched card pairs.
+Both modes match spell-card placement: rules on the left and artwork on the
+right of the dashed fold seam, or rules on the first duplex page and artwork
+on its matching back page. **Fronts only** keeps the illustrated equipment side.
 Gold prices use gold coins and silver prices use silver coins. Sub-gold prices
 are expressed in silver; copper is converted to silver, and electrum/platinum
 to gold or silver as appropriate. Unlisted prices use a neutral question mark.
