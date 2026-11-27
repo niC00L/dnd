@@ -82,9 +82,9 @@ function equipmentStats(card) {
         ? [
             ["DMG Type", card.damage_types.map(titleCase).join(", ") || "See text"],
             ["Ability", card.damage_roll ? equipmentAbility(card) : "See text"],
-            ["DMG", equipmentDamage(card)],
-            ["Properties", card.properties || "None"],
             ["Weight", card.weight || "Not listed"],
+            ["Properties", card.properties || "None"],
+            ["DMG", equipmentDamage(card)],
             ["Cost", card.cost || "Not listed"]
         ]
         : [
@@ -148,7 +148,7 @@ function buildEquipmentCard(card, part) {
     image.src = equipmentImage(card);
     image.alt = `${card.name} (representative artwork)`;
     const weight = element.querySelector(".equipment-weight");
-    weight.querySelector("span").textContent = (card.weight || "?").replace(/\s+/g, "");
+    weight.querySelector("span").textContent = (card.weight || "?").replace(/\s*lbs?\.?\s*$/i, "").replace(/\s+/g, "");
     weight.setAttribute("aria-label", `Weight: ${card.weight || "Not listed"}`);
     const coin = equipmentCoin(card.cost);
     const price = element.querySelector(".equipment-coin");
@@ -157,7 +157,6 @@ function buildEquipmentCard(card, part) {
     price.setAttribute("aria-label", `Cost: ${coin.label}`);
     price.title = coin.label;
     element.querySelector(".equipment-coin-amount").textContent = coin.amount;
-    element.querySelector(".equipment-coin-unit").textContent = coin.currency === "unknown" ? "" : coin.currency[0].toUpperCase();
     const damage = element.querySelector(".equipment-damage");
     damage.querySelector("span").textContent = card.kind === "weapon" ? card.damage_types.map(titleCase).join(" / ") || "Damage" : card.armor_class ? "Armor Class" : card.rarity;
     damage.querySelector("strong").textContent = card.kind === "weapon"

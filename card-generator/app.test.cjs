@@ -935,7 +935,22 @@ test("Weapon damage includes versatile dice on both sides without changing prope
         assert.equal(front.querySelector(".equipment-damage").querySelector("strong").textContent,
             damage_roll ? `${expected} +STR` : expected);
         const back = buildEquipmentBack(card, part);
-        assert.equal(back.querySelector(".equipment-back-stats").children[2].children[1].textContent, expected);
+        assert.equal(back.querySelector(".equipment-back-stats").children[4].children[1].textContent, expected);
+    }
+});
+
+test("Weapon description-side stats swap weight and damage without changing item stats", () => {
+    const { buildEquipmentBack } = app();
+    const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
+    for (const [name, expected] of [
+        ["Dagger", ["DMG Type", "Ability", "Weight", "Properties", "DMG", "Cost"]],
+        ["Chain Shirt", ["Rarity", "Attunement", "Armor Class", "Properties", "Weight", "Cost"]]
+    ]) {
+        const card = cards.find(entry => entry.name === name);
+        const back = buildEquipmentBack(card, { description: card.desc, continuation: false });
+        const stats = back.querySelector(".equipment-back-stats").children;
+        assert.deepEqual(stats.map(stat => stat.children[0].textContent), expected);
+        assert.equal(stats[name === "Dagger" ? 2 : 4].children[1].textContent, card.weight);
     }
 });
 
@@ -974,8 +989,7 @@ test("Equipment template renders matching rarity fronts and backs with coin, art
         assert.equal(front.querySelector(".equipment-coin").dataset.currency, "sp");
         assert.equal(front.querySelector(".equipment-coin").getAttribute("aria-label"), "Cost: 5 SP");
         assert.equal(front.querySelector(".equipment-coin-amount").textContent, "5");
-        assert.equal(front.querySelector(".equipment-coin-unit").textContent, "S");
-        assert.equal(front.querySelector(".equipment-weight").querySelector("span").textContent, "1lb");
+        assert.equal(front.querySelector(".equipment-weight").querySelector("span").textContent, "1");
         assert.equal(front.querySelector(".equipment-feature").querySelector("span").textContent, "Finesse\nLight");
         assert.equal(front.querySelector(".equipment-damage").querySelector("strong").textContent, "1d4 +STR/DEX");
         assert.equal(front.querySelector(".equipment-illustration").src, "./img/equipment/weapons/dagger.png");
@@ -987,6 +1001,30 @@ test("Equipment template renders matching rarity fronts and backs with coin, art
     assert.equal(equipmentCategory({ ...source, weapon_type: "Martial", properties: "Ammunition" }), "Martial Ranged");
 });
 
+test("Equipment image-side values omit units while accessible labels and back stats retain them", () => {
+    const { buildEquipmentCard, buildEquipmentBack } = app();
+    const source = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"))
+        .find(card => card.name === "Dagger");
+    const part = { description: source.desc, continuation: false };
+    for (const [weight, cost, value, amount, currency] of [
+        ["0 lb", "2 gp", "0", "2", "gp"],
+        ["0.5 lb", "5 SP", "0.5", "5", "sp"],
+        ["1,000 LB", "1,000 gp", "1,000", "1,000", "gp"],
+        ["2 lbs.", "1 cp", "2", "0.1", "sp"],
+        ["", "", "?", "?", "unknown"]
+    ]) {
+        const card = { ...source, weight, cost };
+        const front = buildEquipmentCard(card, part);
+        assert.equal(front.querySelector(".equipment-weight").querySelector("span").textContent, value);
+        assert.equal(front.querySelector(".equipment-weight").getAttribute("aria-label"), `Weight: ${weight || "Not listed"}`);
+        assert.equal(front.querySelector(".equipment-coin-amount").textContent, amount);
+        assert.equal(front.querySelector(".equipment-coin").dataset.currency, currency);
+        const back = buildEquipmentBack(card, part);
+        assert.equal(back.querySelector(".equipment-back-stats").children[2].children[1].textContent, weight || "Not listed");
+        assert.equal(back.querySelector(".equipment-back-stats").children[5].children[1].textContent, cost || "Not listed");
+    }
+});
+
 test("Equipment templates reuse spell typography, divider, illustrated summary, and red-panel layout", () => {
     const html = readFileSync(join(__dirname, "index.html"), "utf8");
     const source = readFileSync(join(__dirname, "app.js"), "utf8");
@@ -994,6 +1032,7 @@ test("Equipment templates reuse spell typography, divider, illustrated summary, 
     assert.match(source, /isEquipment\(spell\) \? card\.querySelector\("\.equipment-back-footer"\)/);
     const front = html.split('<template id="equipment-card-template">')[1].split('</template>')[0];
     const back = html.split('<template id="equipment-back-template">')[1].split('</template>')[0];
+    assert.doesNotMatch(front, /equipment-coin-unit/);
     for (const classes of ["card-title back-title equipment-title", "back-summary equipment-front-summary",
         "back-range equipment-damage", "back-keywords", "back-footer equipment-footer"]) {
         assert.ok(front.includes(`class="${classes}"`), classes);
