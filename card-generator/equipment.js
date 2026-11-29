@@ -14,7 +14,8 @@ const EQUIPMENT_ARTWORK = {
     "greatclub": "weapons/greatclub", "handaxe": "weapons/hand-axe", "javelin": "weapons/javelin",
     "light hammer": "weapons/light-hammer", "longbow": "weapons/longbow", "mace": "weapons/mace",
     "quarterstaff": "weapons/quarterstaff", "scimitar": "weapons/scimitar", "sickle": "weapons/sickle",
-    "spear": "weapons/spear",
+    "spear": "weapons/spear", "flail": "weapons/flail", "warhammer": "weapons/warhammer",
+    "mithril greatsword": "weapons/mithril-greatsword",
     "longsword": "weapons/longsword", "sword of xenu's glory": "weapons/longsword-relic",
     "chain mail": "armor/chain-mail", "chain shirt": "armor/chain-shirt",
     "leather armor": "armor/leather-armor", "shield": "armor/shield",
@@ -36,7 +37,10 @@ function equipmentImage(card) {
     const name = card.name.toLowerCase().replaceAll("\u2019", "'");
     const artwork = Object.keys(EQUIPMENT_ARTWORK).find(key => name === key
         || name.startsWith(`${key},`) || name.startsWith(`${key} (+`) || name.endsWith(`(${key})`));
-    if (artwork) return `./img/equipment/${EQUIPMENT_ARTWORK[artwork]}.png`;
+    if (artwork) {
+        const path = EQUIPMENT_ARTWORK[artwork];
+        return `./img/equipment/${path}${path.endsWith(".svg") ? "" : ".png"}`;
+    }
     const key = EQUIPMENT_IMAGES.includes(card.image) ? card.image : "item";
     const fallback = { sword: "longsword", dagger: "dagger", axe: "handaxe", hammer: "light hammer", spear: "spear", bow: "longbow", staff: "quarterstaff" }[key];
     if (fallback) return `./img/equipment/${EQUIPMENT_ARTWORK[fallback]}.png`;
@@ -132,9 +136,39 @@ function appendEquipmentStats(root, card) {
     }
 }
 
-function equipmentDescription(card, part) {
-    if (!card.mastery || part.continuation || part.description.toLowerCase().includes(`mastery`)) return part.description;
-    return `**Mastery: ${card.mastery}.**\n\n${part.description}`;
+function equipmentDescription(card, description) {
+    let paragraphs = description.split(/\n\s*\n/);
+    if (card.kind === "weapon") {
+        const mastery = card.mastery.trim().toLowerCase();
+        const ruleIndex = paragraphs.findIndex(paragraph => {
+            const heading = /^\*\*(?:Mastery:\s*)?([^.*]+)\.\*\*\s*(\S[\s\S]*)$/i.exec(paragraph);
+            return heading && heading[1].trim().toLowerCase() === mastery;
+        });
+        if (mastery && ruleIndex !== -1) {
+            paragraphs[ruleIndex] = paragraphs[ruleIndex].replace(
+                /^\*\*(?:Mastery:\s*)?([^.*]+)\.\*\*/i, "**Mastery: $1.**"
+            );
+            paragraphs = paragraphs.filter((paragraph, index) => index === ruleIndex
+                || !/^\*\*Mastery:\s*([^.*]+)\.\*\*$/i.test(paragraph.trim())
+                || paragraph.trim().slice(2, -3).replace(/^Mastery:\s*/i, "").trim().toLowerCase() !== mastery);
+        }
+        const name = card.name.toLowerCase();
+        if (paragraphs.length > 1 && [`a ${name}.`, `an ${name}.`].includes(paragraphs[0].trim().toLowerCase())) {
+            paragraphs.shift();
+        }
+    }
+    if (card.attunement) {
+        const requirementIndex = paragraphs.findIndex(paragraph =>
+            /^(?:\*\*Attunement\.\*\*\s*)?(?:\*\*)?(?:Requires?|Needs?)\s+attunement\b/i.test(paragraph.trim()));
+        let requirement = requirementIndex === -1
+            ? "**Requires attunement.**"
+            : paragraphs.splice(requirementIndex, 1)[0];
+        if (/^(?:\*\*Attunement\.\*\*\s*)?(?:\*\*)?Requires attunement\.?(?:\*\*)?$/i.test(requirement.trim())) {
+            requirement = "**Requires attunement.**";
+        }
+        paragraphs.unshift(requirement);
+    }
+    return paragraphs.join("\n\n");
 }
 
 function buildEquipmentCard(card, part) {
@@ -147,6 +181,7 @@ function buildEquipmentCard(card, part) {
     const image = element.querySelector(".equipment-illustration");
     image.src = equipmentImage(card);
     image.alt = `${card.name} (representative artwork)`;
+    element.querySelector(".equipment-attunement").hidden = !card.attunement;
     const weight = element.querySelector(".equipment-weight");
     weight.querySelector("span").textContent = (card.weight || "?").replace(/\s*lbs?\.?\s*$/i, "").replace(/\s+/g, "");
     weight.setAttribute("aria-label", `Weight: ${card.weight || "Not listed"}`);
@@ -199,7 +234,7 @@ function buildEquipmentBack(card, part) {
     element.classList.toggle("is-dense", part.description.length > 200);
     element.classList.toggle("is-very-dense", part.description.length > 340);
     appendEquipmentStats(element.querySelector(".equipment-back-stats"), card);
-    renderDescription(element.querySelector(".card-description"), equipmentDescription(card, part));
+    renderDescription(element.querySelector(".card-description"), part.description);
     element.querySelector(".equipment-back-footer strong").textContent = card.kind === "weapon" ? "Weapon" : "Item";
     element.querySelector(".equipment-back-footer span").textContent = equipmentCategory(card);
     return element;
@@ -261,7 +296,8 @@ function openEquipmentEditor(card = null) {
             "range_text", "properties", "mastery", "armor_class", "weapon_type", "desc", "image"]) {
             form.elements[name].value = card[name];
         }
-        form.elements.damage_type.value = card.damage_types[0] || "";
+        const damageTypes = new Set(card.damage_types);
+        for (const option of form.elements.damage_type.options) option.selected = damageTypes.has(option.value);
         form.elements.attunement.checked = card.attunement;
     } else {
         form.elements.kind.value = state.activeTab === "weapons" ? "weapon" : "item";
@@ -283,7 +319,7 @@ function readEquipmentForm() {
     }
     card.magic = card.rarity !== "Mundane";
     card.attunement = fields.attunement.checked;
-    card.damage_types = fields.damage_type.value ? [fields.damage_type.value] : [];
+    card.damage_types = Array.from(fields.damage_type.selectedOptions, option => option.value);
     return card;
 }
 
@@ -292,7 +328,7 @@ function updateEquipmentPreview() {
     if (!card.name) card.name = "Custom equipment";
     if (!card.desc) card.desc = "Your item description.";
     const root = document.querySelector("#equipment-preview");
-    root.replaceChildren(buildEquipmentCard(card, { description: card.desc, continuation: false }));
+    renderEditorPreview(root, card);
     document.querySelector("#equipment-form").querySelectorAll("[data-weapon-field]").forEach(label => {
         label.hidden = card.kind !== "weapon";
     });
