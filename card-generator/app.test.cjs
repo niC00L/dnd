@@ -11,7 +11,7 @@ class Element {
         this.children = [];
         this.attributes = {};
         this.dataset = {};
-        this.style = {};
+        this.style = { setProperty(name, value) { this[name] = value; } };
         this.fields = new Map();
         this.classList = { toggle() {}, add() {} };
     }
@@ -463,20 +463,31 @@ for (const size of ["half", "standard"]) {
     for (const mode of ["none", "fold", "duplex"]) {
         test(`${size} / ${mode}: page capacity and partial-sheet ordering`, () => {
             const context = app(size, mode);
-            const capacity = size === "half" ? (mode === "fold" ? 8 : 16) : (mode === "fold" ? 3 : 9);
+            const landscape = size === "half" && mode === "fold";
+            const orientation = landscape ? "landscape" : "portrait";
+            const capacity = size === "half" ? (landscape ? 9 : 16) : (mode === "fold" ? 3 : 9);
             assert.equal(context.cardSizeSettings().cardsPerPage, capacity);
             selectCards(context, capacity + 1);
             context.renderPrintPages();
+            context.updateSelectionSummary();
+            assert.equal(context.printRoot.dataset.orientation, orientation);
+            assert.ok(context.elements.printHelp.textContent.startsWith(`Print A4 ${orientation} at 100%`));
             const pages = context.printRoot.children;
             assert.equal(pages.length, mode === "duplex" ? 4 : 2);
             assert.equal(pages[0].children.length, capacity);
             if (mode === "fold") {
-                for (const pair of pages[0].children) {
+                const columns = landscape ? 3 : 1;
+                for (const [index, pair] of pages[0].children.entries()) {
+                    assert.equal(pair.style.gridColumn, String(index % columns + 1));
+                    assert.equal(pair.style.gridRow, String(Math.floor(index / columns) + 1));
                     assert.equal(pair.children.length, 2);
                     assert.equal(pair.children[0].tag, "front");
                     assert.equal(pair.children[1].tag, "back");
                     assert.equal(pair.children[0].key, pair.children[1].key);
                 }
+                assert.equal(pages[1].children.length, 1);
+                assert.equal(pages[1].children[0].style.gridColumn, "1");
+                assert.equal(pages[1].children[0].style.gridRow, "1");
             } else if (mode === "duplex") {
                 const columns = size === "half" ? 4 : 3;
                 pages[1].children.forEach((back, index) => {

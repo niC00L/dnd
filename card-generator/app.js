@@ -73,16 +73,16 @@ let cardMeasurementRoot;
 
 function cardSizeSettings() {
     const standard = document.body.dataset.cardSize === "standard";
-    const columns = standard ? 3 : 4;
-    const rows = standard ? 3 : 4;
     const mode = document.querySelector('input[name="card-backs"]:checked').value;
-    const pairsPerRow = Math.floor(columns / 2);
+    const fold = mode === "fold";
+    const columns = standard ? (fold ? 1 : 3) : (fold ? 3 : 4);
+    const rows = standard || fold ? 3 : 4;
     return {
         columns,
         rows,
         mode,
-        pairsPerRow,
-        cardsPerPage: mode === "fold" ? pairsPerRow * rows : columns * rows,
+        orientation: fold && !standard ? "landscape" : "portrait",
+        cardsPerPage: columns * rows,
         maxTextLength: 900,
         label: standard ? "Standard" : "Half size",
         dimensions: standard ? "63.5 x 88.9 mm" : "44.5 x 63.5 mm"
@@ -794,7 +794,7 @@ function updateSelectionSummary() {
         fold: " Cut around each front/back pair, fold along the shared edge, then glue. Print single-sided.",
         duplex: " Print double-sided, flipping on the long edge. Each front page is followed by its mirrored back page. Test one sheet first."
     };
-    elements.printHelp.textContent = `Print A4 at 100% / actual size with backgrounds enabled and headers/footers off.${instructions[size.mode]}`;
+    elements.printHelp.textContent = `Print A4 ${size.orientation} at 100% / actual size with backgrounds enabled and headers/footers off.${instructions[size.mode]}`;
 }
 
 function renderSelectedCards() {
@@ -1225,7 +1225,10 @@ function toggleSpell(spell) {
 
 function renderPrintPages() {
     elements.printRoot.replaceChildren();
-    const { cardsPerPage, columns, mode, pairsPerRow } = cardSizeSettings();
+    const { cardsPerPage, columns, rows, mode, orientation } = cardSizeSettings();
+    elements.printRoot.dataset.orientation = orientation;
+    elements.printRoot.style.setProperty("--print-columns", String(columns));
+    elements.printRoot.style.setProperty("--print-rows", String(rows));
     const selected = [...state.selected.values()].flatMap(spell => {
         const parts = getSpellCardParts(spell);
         return Array.from({ length: state.copies.get(spell.key) || 1 }, () =>
@@ -1242,8 +1245,8 @@ function renderPrintPages() {
             if (mode === "fold") {
                 const pair = document.createElement("div");
                 pair.className = "print-card-pair";
-                pair.style.gridColumn = String(index % pairsPerRow + 1);
-                pair.style.gridRow = String(Math.floor(index / pairsPerRow) + 1);
+                pair.style.gridColumn = String(index % columns + 1);
+                pair.style.gridRow = String(Math.floor(index / columns) + 1);
                 pair.append(front, isEquipment(spell) ? buildCard(spell, part) : buildBack(spell, part));
                 page.append(pair);
             } else {

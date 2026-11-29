@@ -145,8 +145,8 @@ Select cards from any library, choose a card size, and choose **Card backs**:
   per A4 page.
 - **Fold and glue** places each front immediately beside its corresponding back,
   with a dashed fold seam and no gap between them. Cut around the whole pair,
-  fold on the seam, and glue. Print single-sided. Each page fits 8 half-size or
-  3 standard pairs.
+  fold on the seam, and glue. Print single-sided. An A4 landscape page fits 9
+  half-size pairs in a 3-by-3 grid. An A4 portrait page fits 3 standard pairs.
 - **Double-sided** alternates a front page with its matching back page. Back
   columns are reversed, including empty positions on partial pages. Print
   duplex with **flip on long edge**. Each sheet fits 16 half-size or 9 standard
@@ -157,10 +157,11 @@ Each copy includes all continuation cards and the backs chosen above. Counts
 include every copy; previews show each entry once. Copy counts are saved with
 the selection, and removing an entry resets its count to one.
 
-Use **A4 portrait**, **100% / actual size**, background graphics enabled,
-and browser headers/footers disabled. Do not use fit-to-page or multiple pages
-per sheet. Test one sheet before a large duplex run: printer feed tolerances
-can affect physical alignment.
+Use **A4 landscape** for half-size **Fold and glue**, and **A4 portrait** for
+all other layouts. Print at **100% / actual size**, with background graphics
+enabled and browser headers/footers disabled. Do not use fit-to-page or
+multiple pages per sheet. Test one sheet before a large duplex run: printer
+feed tolerances can affect physical alignment.
 
 Back previews appear after their fronts in the selection panel when either
 back option is enabled. Keyword icons replace their redundant damage-type,
