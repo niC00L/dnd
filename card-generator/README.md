@@ -26,6 +26,12 @@ Use **+ Custom card** on a tab to create that kind of card. Equipment supports
 damage, range, properties/charges, mastery, armor class, rarity, attunement,
 cost, weight, descriptions, and illustrations. **Customize** beside built-in
 equipment creates an editable custom copy without modifying the library.
+Spell and weapon editors support multiple damage types, including Magical.
+Use Ctrl-click (Windows) or Command-click (Mac) to select more than one type.
+The editor previews both sides of each card, including continuation cards.
+Equipment requiring attunement shows an icon on the illustrated side and an
+attunement requirement at the start of its description. Weapon mastery rules
+are labeled where they appear in the description.
 Descriptions are measured in the card layout before splitting. Near-fit spell
 descriptions use slightly tighter line spacing without reducing the font size;
 longer descriptions are split into continuation cards.
@@ -38,11 +44,15 @@ permission to use.
 Chain Mail, Chain Shirt, Leather Armor, and Thieves' Tools use their supplied
 cutouts, including matching armor variants. Items without a supplied cutout
 retain fallback artwork.
+Warhammer and Mithril Greatsword use original textured illustrations with
+transparent PNGs and editable SVG sources in `img/equipment/weapons`.
 Equipment illustrations are displayed brighter with softened shadows in previews
 and print to keep darker artwork readable; the original image files are unchanged.
+Warhammer and Mithril Greatsword use a separate brightness and contrast
+adjustment to retain their detail while matching the other weapons.
 
-Custom cards, uploaded images, and the shared print selection persist in this
-browser. **Save JSON** backs up all custom card types and their images;
+Custom cards, uploaded images, the shared print selection, and print size and
+card-back settings persist in this browser. **Save JSON** backs up all custom card types and their images;
 **Load JSON** restores or merges them. Existing custom-spell files still work.
 Large uploads can fill browser storage; save a JSON backup and use smaller
 images if storage is full.

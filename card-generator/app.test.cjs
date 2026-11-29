@@ -27,6 +27,21 @@ class Element {
 
 function app(size = "half", mode = "none", measureFits = null, fetch = undefined, localStorage = undefined) {
     const printRoot = new Element("div");
+    const radioGroup = (values, selected) => {
+        const inputs = values.map(value => ({ value, selected: value === selected }));
+        for (const input of inputs) {
+            Object.defineProperty(input, "checked", {
+                get() { return this.selected; },
+                set(checked) {
+                    if (checked) inputs.forEach(other => { other.selected = false; });
+                    this.selected = checked;
+                }
+            });
+        }
+        return inputs;
+    };
+    const sizes = radioGroup(["standard", "half"], size);
+    const modes = radioGroup(["none", "fold", "duplex"], mode);
     const backTemplate = {
         content: {
             firstElementChild: {
@@ -44,8 +59,8 @@ function app(size = "half", mode = "none", measureFits = null, fetch = undefined
     };
     const document = {
         body: { dataset: { cardSize: size } },
-        querySelector: selector => selector === "#print-root" ? printRoot : ["#spell-back-template", "#equipment-card-template", "#equipment-back-template"].includes(selector) ? backTemplate : { value: mode },
-        querySelectorAll: () => [],
+        querySelector: selector => selector === "#print-root" ? printRoot : selector === 'input[name="card-backs"]:checked' ? modes.find(input => input.checked) : ["#spell-back-template", "#equipment-card-template", "#equipment-back-template"].includes(selector) ? backTemplate : { value: mode },
+        querySelectorAll: selector => selector === 'input[name="card-size"]' ? sizes : selector === 'input[name="card-backs"]' ? modes : [],
         createDocumentFragment: () => new Element("#fragment"),
         createTextNode: text => Object.assign(new Element("#text"), { textContent: text }),
         createElement: tag => new Element(tag),
@@ -62,7 +77,7 @@ function app(size = "half", mode = "none", measureFits = null, fetch = undefined
         const buildSpellBack = buildBack;
         buildBack = (spell, part) => Object.assign(document.createElement("back"), { key: spell.key, part });
         ({ state, elements, printRoot: elements.printRoot, cardSizeSettings, renderPrintPages,
-           saveSelection, restoreSelection, updateSelectionSummary,
+           saveSelection, restoreSelection, savePrintSettings, restorePrintSettings, updateSelectionSummary, renderEditorPreview,
            spellArea, areaImage, areaLabel, areaGridUnit, buildAreaDiagram, buildSpellBack, backTargetCount, backKeywordText,
            isCustomEquipment, isEquipment, equipmentStats, equipmentImage, equipmentCoin, equipmentRarity, equipmentAbility, equipmentCategory,
            buildEquipmentCard, buildEquipmentBack, equipmentProperties, getSpellCardParts, keywordContent,
@@ -601,6 +616,58 @@ test("Selection storage restores legacy selections and round-trips per-entry cop
     assert.equal(context.state.copies.get("second"), 1);
 });
 
+test("Editor previews show matching front and back for every continuation", () => {
+    const { renderEditorPreview } = app();
+    const preview = new Element("div");
+    const parts = [{ description: "First", continuation: false }, { description: "Next", continuation: true }];
+    for (const kind of ["spell", "weapon", "item"]) {
+        const card = { key: kind, kind, parts };
+        renderEditorPreview(preview, card);
+        assert.deepEqual(preview.children.map(side => side.tag), ["front", "back", "front", "back"]);
+        for (let index = 0; index < parts.length; index++) {
+            assert.equal(preview.children[index * 2].part, parts[index]);
+            assert.equal(preview.children[index * 2 + 1].part, parts[index]);
+        }
+    }
+});
+
+test("Print settings persist and restore every size and card-back combination", () => {
+    const stored = new Map();
+    const storage = {
+        getItem: key => stored.get(key) ?? null,
+        setItem: (key, value) => stored.set(key, value)
+    };
+    for (const size of ["half", "standard"]) {
+        for (const mode of ["none", "fold", "duplex"]) {
+            const original = app(size, mode, null, undefined, storage);
+            original.savePrintSettings();
+            const restored = app("half", "none", null, undefined, storage);
+            restored.restorePrintSettings();
+            assert.equal(restored.elements.cardSizeInputs.find(input => input.checked).value, size);
+            assert.equal(restored.elements.backInputs.find(input => input.checked).value, mode);
+            assert.equal(restored.cardSizeSettings().label, size === "half" ? "Half size" : "Standard");
+            assert.equal(restored.cardSizeSettings().mode, mode);
+        }
+    }
+});
+
+test("Missing or invalid print settings preserve defaults and restore valid choices independently", () => {
+    let stored = null;
+    const storage = { getItem: () => stored };
+    const context = app("half", "none", null, undefined, storage);
+    context.restorePrintSettings();
+    assert.equal(context.cardSizeSettings().label, "Half size");
+    assert.equal(context.cardSizeSettings().mode, "none");
+    stored = JSON.stringify({ size: "invalid", mode: "duplex" });
+    context.restorePrintSettings();
+    assert.equal(context.cardSizeSettings().label, "Half size");
+    assert.equal(context.cardSizeSettings().mode, "duplex");
+    stored = JSON.stringify({ size: "standard", mode: "invalid" });
+    context.restorePrintSettings();
+    assert.equal(context.cardSizeSettings().label, "Standard");
+    assert.equal(context.cardSizeSettings().mode, "duplex");
+});
+
 test("Area metadata, missing SRD areas, radius, diameter, and line dimensions", () => {
     const { spellArea, areaLabel } = app();
     assert.equal(spellArea({ desc: "Protective spirits flit around you in a 15-foot Emanation for the duration." }).size, 15);
@@ -862,6 +929,23 @@ test("Equipment loading rejects invalid custom data and duplicate keys, but acce
     assert.equal((await loadEquipment()).length, cards.length);
 });
 
+test("Custom cards support multiple damage types including Magical with its own icon", () => {
+    const { isCustomEquipment, equipmentStats, spellKeywords } = app();
+    const html = readFileSync(join(__dirname, "index.html"), "utf8");
+    const base = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"))
+        .find(card => card.kind === "weapon");
+    const weapon = { ...base, key: "custom-mixed-damage", damage_types: ["fire", "magical"] };
+    assert.equal(isCustomEquipment(weapon), true);
+    assert.equal(equipmentStats(weapon)[0][1], "Fire, Magical");
+    assert.equal((html.match(/<select name="damage_type" multiple size="5"/g) || []).length, 2);
+    const effect = spellKeywords({
+        damage_roll: "1d6", damage_types: ["fire", "magical"], desc: ""
+    });
+    assert.equal(effect.effect.text, "1d6 Fire Magical");
+    assert.deepEqual(Array.from(effect.effect.icons), ["fire", "magical"]);
+    assert.ok(existsSync(join(__dirname, "img", "icons", "magical.svg")));
+});
+
 test("Equipment loading reports custom file request failures", async () => {
     const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
     const { loadEquipment } = app("half", "none", null, async url => ({
@@ -898,6 +982,32 @@ test("Equipment presentation selects rarity, weapon ability, and supplied artwor
     assert.equal(equipmentImage({ name: "Dagger, +1", image: "dagger" }), "./img/equipment/weapons/dagger.png");
     assert.equal(equipmentImage({ name: "Adamantine Armor (Chain Shirt)", image: "armor" }), "./img/equipment/armor/chain-shirt.png");
     assert.equal(equipmentImage({ name: "Adamantine Armor (Breastplate)", image: "armor" }), "./img/equipment/art-armor.png");
+});
+
+test("Warhammer and mithril greatsword use their own artwork without overriding uploads", () => {
+    const { equipmentImage } = app();
+    for (const [name, artwork] of [
+        ["Warhammer", "warhammer"],
+        ["Warhammer, +1", "warhammer"],
+        ["Mithril Greatsword (+1)", "mithril-greatsword"]
+    ]) {
+        const card = { name, image: "sword" };
+        const path = `./img/equipment/weapons/${artwork}.png`;
+        assert.equal(equipmentImage(card), path, name);
+        assert.ok(existsSync(join(__dirname, path)));
+        assert.equal(equipmentImage({ ...card, image_data: "custom-upload" }), "custom-upload");
+    }
+});
+
+test("Flails use the dedicated illustration without overriding uploads", () => {
+    const { equipmentImage } = app();
+    const path = "./img/equipment/weapons/flail.png";
+    for (const name of ["Flail", "Flail, +1"]) {
+        const card = { name, image: "weapon" };
+        assert.equal(equipmentImage(card), path, name);
+        assert.ok(existsSync(join(__dirname, path)));
+        assert.equal(equipmentImage({ ...card, image_data: "custom-upload" }), "custom-upload");
+    }
 });
 
 test("New item cutouts cover base items and enchanted armor without overriding uploads", () => {
@@ -996,9 +1106,80 @@ test("Equipment template renders matching rarity fronts and backs with coin, art
         assert.equal(back.querySelector(".equipment-back-stats").children.length, 6);
         assert.equal(back.querySelector(".equipment-back-footer span").textContent, "Simple Melee");
         const description = back.querySelector(".card-description").children[0];
-        assert.equal(description.children[0].textContent, "Mastery: Nick.");
+        assert.equal(description.children[0].textContent, "A sharp blade.");
     }
     assert.equal(equipmentCategory({ ...source, weapon_type: "Martial", properties: "Ammunition" }), "Martial Ranged");
+});
+
+test("Equipment descriptions place mastery with its rule and attunement first before splitting", () => {
+    const { getSpellCardParts } = app("half", "fold", () => true);
+    const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
+    const warhammer = cards.find(card => card.name === "Warhammer");
+    const description = getSpellCardParts(warhammer)[0].description;
+    assert.match(description, /^\*\*Mastery: Push\.\*\* If you hit/);
+    assert.doesNotMatch(description, /A warhammer\./i);
+
+    const weapon = { ...warhammer, attunement: true, desc:
+        "**Mastery: Push.**\n\nA warhammer.\n\nA magical effect.\n\n**Push.** If you hit, push the target." };
+    const formatted = getSpellCardParts(weapon)[0].description;
+    assert.equal(formatted, "**Requires attunement.**\n\nA magical effect.\n\n**Mastery: Push.** If you hit, push the target.");
+    const item = cards.find(card => card.name === "Pearl of Power");
+    const itemDescription = getSpellCardParts(item)[0].description;
+    assert.match(itemDescription, /^\*\*Attunement\.\*\* Requires Attunement by a Spellcaster/);
+    assert.equal((itemDescription.match(/\*\*Attunement\.\*\*/g) || []).length, 1);
+
+    const custom = { ...warhammer, name: "Custom weapon", attunement: true, desc:
+        "A useful description.\n\n**Push.** Push the target." };
+    assert.match(getSpellCardParts(custom)[0].description,
+        /^\*\*Requires attunement\.\*\*\n\nA useful description\.\n\n\*\*Mastery: Push\.\*\*/);
+    for (const requirement of ["**Attunement.** Requires attunement.", "**Requires attunement.**"]) {
+        const existing = { ...custom, desc: `${requirement}\n\nA useful description.` };
+        assert.equal(getSpellCardParts(existing)[0].description, "**Requires attunement.**\n\nA useful description.");
+    }
+    const noRule = { ...warhammer, desc: "This weapon mentions mastery but has no rule." };
+    assert.equal(getSpellCardParts(noRule)[0].description, noRule.desc);
+});
+
+test("Attunement icons appear on illustrated equipment only when required", () => {
+    const { buildEquipmentCard } = app();
+    const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
+    const part = { description: "Test.", continuation: false };
+    for (const kind of ["weapon", "item"]) {
+        const source = cards.find(card => card.kind === kind);
+        for (const attunement of [true, false]) {
+            const front = buildEquipmentCard({ ...source, attunement }, part);
+            assert.equal(front.querySelector(".equipment-attunement").hidden, !attunement);
+        }
+    }
+    const html = readFileSync(join(__dirname, "index.html"), "utf8");
+    const front = html.split('<template id="equipment-card-template">')[1].split('</template>')[0];
+    assert.match(front, /class="back-keywords">[\s\S]*class="equipment-attunement" role="img" aria-label="Requires attunement"[^>]*><img src="\.\/img\/icons\/icon-attunement\.svg" alt="">/);
+    assert.ok(front.indexOf('class="equipment-attunement"') < front.indexOf('class="equipment-feature"'));
+    assert.ok(front.indexOf('class="equipment-attunement"') < front.indexOf('class="equipment-range"'));
+    assert.ok(existsSync(join(__dirname, "img", "icons", "icon-attunement.svg")));
+});
+
+test("All library weapon mastery rules are labeled in place", () => {
+    const { getSpellCardParts } = app("half", "fold", () => true);
+    const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
+    for (const card of cards.filter(entry => entry.kind === "weapon" && entry.mastery)) {
+        const description = getSpellCardParts(card)[0].description;
+        const heading = `**Mastery: ${card.mastery}.**`;
+        assert.ok(description.includes(heading), card.name);
+        assert.equal(description.split(heading).length, 2, card.name);
+        assert.ok(!description.toLowerCase().startsWith(`a ${card.name.toLowerCase()}.\n\n`), card.name);
+    }
+});
+
+test("Attunement is included once before equipment descriptions are split", () => {
+    const { getSpellCardParts } = app("half", "fold", (card, part) => part.description.length <= 150);
+    const source = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"))
+        .find(card => card.name === "Pearl of Power");
+    const card = { ...source, desc: "A useful magical effect. ".repeat(30) };
+    const parts = getSpellCardParts(card);
+    assert.ok(parts.length > 1);
+    assert.match(parts[0].description, /^\*\*Requires attunement\.\*\*/);
+    assert.ok(parts.slice(1).every(part => !part.description.includes("**Requires attunement.**")));
 });
 
 test("Equipment image-side values omit units while accessible labels and back stats retain them", () => {

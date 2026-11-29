@@ -8,9 +8,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400;1,700&family=Girassol&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="app.css?v=equipment-1">
-    <script src="equipment.js?v=equipment-1" defer></script>
-    <script src="app.js?v=equipment-1" defer></script>
+    <link rel="stylesheet" href="app.css?v=damage-types-multiselect-1">
+    <script src="equipment.js?v=damage-types-multiselect-1" defer></script>
+    <script src="app.js?v=damage-types-multiselect-1" defer></script>
 </head>
 <body data-card-size="half">
     <header class="topbar">
@@ -150,7 +150,10 @@
                     </fieldset>
                     <label>Attack / save<select name="attack"></select></label>
                     <label>Damage dice<input name="damage_roll" placeholder="2d6" maxlength="60"></label>
-                    <label>Damage type<select name="damage_type"></select></label>
+                    <label>Damage types
+                        <select name="damage_type" multiple size="5" aria-describedby="spell-damage-type-help"></select>
+                        <small class="damage-type-help" id="spell-damage-type-help">Use Ctrl-click (Windows) or Command-click (Mac) to select multiple. Leave all unselected for none.</small>
+                    </label>
                     <label>Area shape<select name="shape_type"></select></label>
                     <label>Area size (feet)<input name="shape_size" type="number" min="1" max="10000" step="1"></label>
                     <fieldset class="custom-checks wide-field"><legend>Components</legend>
@@ -188,7 +191,10 @@
                     <label>Cost<input name="cost" maxlength="100" placeholder="15 gp"></label>
                     <label>Weight<input name="weight" maxlength="100" placeholder="3 lb"></label>
                     <label data-weapon-field>Damage dice<input name="damage_roll" maxlength="100" placeholder="1d8 + 1"></label>
-                    <label data-weapon-field>Damage type<select name="damage_type"><option value="">None</option></select></label>
+                    <label data-weapon-field>Damage types
+                        <select name="damage_type" multiple size="5" aria-describedby="weapon-damage-type-help"></select>
+                        <small class="damage-type-help" id="weapon-damage-type-help">Use Ctrl-click (Windows) or Command-click (Mac) to select multiple. Leave all unselected for none.</small>
+                    </label>
                     <label data-weapon-field>Range / reach<input name="range_text" maxlength="100" placeholder="5 ft or 80/320 ft"></label>
                     <label data-weapon-field>Weapon type<input name="weapon_type" maxlength="100" placeholder="Simple / Martial"></label>
                     <label data-weapon-field>Mastery<input name="mastery" maxlength="100" placeholder="Sap"></label>
@@ -221,6 +227,7 @@
             <div class="back-summary equipment-front-summary">
                 <div class="back-range equipment-damage"><span></span><strong></strong></div>
                 <div class="back-keywords">
+                    <div class="equipment-attunement" role="img" aria-label="Requires attunement" title="Requires attunement" hidden><img src="./img/icons/icon-attunement.svg" alt=""></div>
                     <div class="equipment-feature"><img src="./img/icons/icon-feature.svg" alt="Properties"><span></span></div>
                     <div class="equipment-range"><img src="./img/icons/icon-thrown.svg" alt="Range"><span></span></div>
                 </div>

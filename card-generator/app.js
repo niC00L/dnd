@@ -1,5 +1,6 @@
 const SPELL_DATA_URLS = ["./data/spells-2024-srd.json", "./data/spells-2024-phb-supplement.json"];
 const SELECTION_STORAGE_KEY = "card-generator.selected-spells";
+const PRINT_SETTINGS_STORAGE_KEY = "card-generator.print-settings";
 const CUSTOM_CARDS_STORAGE_KEY = "card-generator.custom-cards";
 const CUSTOM_CARDS_DATA_URL = "./data/custom-spells.json";
 const SPELL_CLASSES = ["Artificer", "Bard", "Cleric", "Druid", "Paladin", "Ranger", "Sorcerer", "Warlock", "Wizard"];
@@ -8,7 +9,7 @@ const CASTING_TIMES = ["Action", "Bonus Action", "Reaction", "1 minute", "10 min
 const ICON_URL = "./img/icons/";
 const DAMAGE_ICONS = new Set([
     "acid", "bludgeoning", "cold", "fire", "force", "lightning", "necrotic",
-    "piercing", "poison", "psychic", "radiant", "slashing", "thunder"
+    "magical", "piercing", "poison", "psychic", "radiant", "slashing", "thunder"
 ]);
 const CONDITION_ICONS = [
     "blinded", "charmed", "deafened", "exhaustion", "frightened", "invisible",
@@ -462,7 +463,8 @@ function getSpellCardParts(spell) {
 
     const customProperties = isEquipment(spell) && spell.properties && (spell.key.startsWith("custom-") || spell.properties.length > 110)
         ? `\n\n**Properties / charges.** ${spell.properties}` : "";
-    const description = normalizeDescription((spell.desc || "Description unavailable in this data source.") + customProperties);
+    const rawDescription = normalizeDescription((spell.desc || "Description unavailable in this data source.") + customProperties);
+    const description = isEquipment(spell) ? equipmentDescription(spell, rawDescription) : rawDescription;
     const parts = [{
         description,
         continuation: false,
@@ -869,7 +871,7 @@ function readCustomCard() {
         attack_roll: attack === "ranged" || attack === "melee",
         saving_throw_ability: Object.hasOwn(ABILITY_ABBREVIATIONS, attack) ? attack : "",
         damage_roll: fields.damage_roll.value.trim(),
-        damage_types: fields.damage_type.value ? [fields.damage_type.value] : [],
+        damage_types: Array.from(fields.damage_type.selectedOptions, option => option.value),
         shape_type: fields.shape_type.value || null,
         shape_size: fields.shape_type.value ? Number(fields.shape_size.value) || null : null,
         shape_size_unit: "feet",
@@ -890,7 +892,14 @@ function updateCustomPreview() {
     fields.material_specified.disabled = !fields.material.checked;
     fields.shape_size.required = Boolean(fields.shape_type.value);
     const spell = readCustomCard();
-    customEditor.preview.replaceChildren(...getSpellCardParts(spell).map(part => buildCard(spell, part)));
+    renderEditorPreview(customEditor.preview, spell);
+}
+
+function renderEditorPreview(root, card) {
+    root.replaceChildren(...getSpellCardParts(card).flatMap(part => [
+        buildCard(card, part),
+        buildBack(card, part)
+    ]));
 }
 
 function renderClassPicker() {
@@ -997,7 +1006,8 @@ function openCustomEditor(spell = null) {
         const castingTime = formatCastingTime(spell.casting_time).replaceAll("-", " ");
         setEditorOption(fields.casting_time, CASTING_TIMES.find(time => time.toLowerCase() === castingTime.toLowerCase()) || castingTime);
         fields.attack.value = spell.custom_attack || spell.saving_throw_ability || "none";
-        fields.damage_type.value = spell.damage_types?.[0] || "";
+        const damageTypes = new Set(spell.damage_types || []);
+        for (const option of fields.damage_type.options) option.selected = damageTypes.has(option.value);
         fields.shape_type.value = spell.shape_type || "";
         for (const field of ["verbal", "somatic", "material", "concentration", "ritual"]) fields[field].checked = Boolean(spell[field]);
     }
@@ -1143,6 +1153,43 @@ function saveSelection() {
     }
 }
 
+function savePrintSettings() {
+    try {
+        localStorage.setItem(PRINT_SETTINGS_STORAGE_KEY, JSON.stringify({
+            size: document.body.dataset.cardSize,
+            mode: document.querySelector('input[name="card-backs"]:checked').value
+        }));
+    } catch (error) {
+        console.warn("Could not save print settings.", error);
+    }
+}
+
+function restorePrintSettings() {
+    try {
+        const settings = JSON.parse(localStorage.getItem(PRINT_SETTINGS_STORAGE_KEY) || "null");
+        if (settings === null) return;
+        if (typeof settings !== "object" || Array.isArray(settings)) {
+            console.warn("Could not restore invalid print settings.", settings);
+            return;
+        }
+        const size = elements.cardSizeInputs.find(input => input.value === settings.size);
+        const mode = elements.backInputs.find(input => input.value === settings.mode);
+        if (size) {
+            size.checked = true;
+            document.body.dataset.cardSize = size.value;
+        } else {
+            console.warn("Could not restore invalid card size.", settings.size);
+        }
+        if (mode) {
+            mode.checked = true;
+        } else {
+            console.warn("Could not restore invalid card back setting.", settings.mode);
+        }
+    } catch (error) {
+        console.warn("Could not restore print settings.", error);
+    }
+}
+
 function restoreSelection() {
     try {
         const keys = JSON.parse(localStorage.getItem(SELECTION_STORAGE_KEY) || "[]");
@@ -1270,7 +1317,7 @@ for (const [name, options] of Object.entries({
     casting_time: CASTING_TIMES.map(time => [time, time]),
     attack: [["none", "None"], ["ranged", "Ranged spell attack"], ["melee", "Melee spell attack"],
         ...Object.keys(ABILITY_ABBREVIATIONS).map(ability => [ability, `${titleCase(ability)} save`])],
-    damage_type: [["", "None"], ...[...DAMAGE_ICONS].map(type => [type, titleCase(type)])],
+    damage_type: [...DAMAGE_ICONS].map(type => [type, titleCase(type)]),
     shape_type: [["", "None"], ...[...AREA_ICONS].map(shape => [shape, titleCase(shape)])]
 })) {
     for (const [value, label] of options) customEditor.form.elements[name].add(new Option(label, value));
@@ -1392,12 +1439,17 @@ for (const input of elements.cardSizeInputs) {
     input.addEventListener("change", () => {
         if (!input.checked) return;
         document.body.dataset.cardSize = input.value;
+        savePrintSettings();
         renderSelectedCards();
     });
 }
 
 for (const input of elements.backInputs) {
-    input.addEventListener("change", renderSelectedCards);
+    input.addEventListener("change", () => {
+        if (!input.checked) return;
+        savePrintSettings();
+        renderSelectedCards();
+    });
 }
 
 window.addEventListener("beforeprint", renderPrintPages);
@@ -1426,5 +1478,6 @@ elements.printButton.addEventListener("click", async () => {
     }
 });
 
+restorePrintSettings();
 initializeEquipmentEditor();
 loadSpells();

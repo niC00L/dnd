@@ -23,5 +23,27 @@
       "url": "https://api.open5e.com/v2/items/srd-2024_longsword/",
       "license": "CC BY 4.0"
     }
+  }, 
+    {
+    "key": "equipment-homebrew_mithril-greatsword",
+    "image_data": "",
+    "name": "Mithril Greatsword (+2)",
+    "kind": "weapon",
+    "category": "Weapon",
+    "rarity": "Rare",
+    "cost": "800 gp",
+    "weight": "6 lb",
+    "damage_roll": "2d6",
+    "range_text": "5 ft",
+    "properties": "Two-Handed",
+    "mastery": "Graze",
+    "armor_class": "",
+    "weapon_type": "Martial",
+    "desc": "You have a bonus to attack rolls and damage rolls made with this magic weapon.\n\n**Graze.** If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.",
+    "image": "sword",
+    "magic": true,
+    "attunement": true,
+    "damage_types": [
+      "slashing"    ]
   }
 ]
