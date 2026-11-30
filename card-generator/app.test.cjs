@@ -974,8 +974,8 @@ test("Equipment coins preserve gold and silver prices and convert other denomina
         assert.equal(equipmentCoin(cost).currency, currency);
         assert.equal(equipmentCoin(cost).label, `${amount} ${currency.toUpperCase()}`);
     }
-    assert.equal(equipmentCoin("Not listed").currency, "unknown");
-    assert.equal(equipmentCoin("").amount, "?");
+    assert.equal(equipmentCoin("?").currency, "unknown");
+    assert.equal(equipmentCoin("").label, "?");
 });
 
 test("Equipment presentation selects rarity, weapon ability, and supplied artwork", () => {
@@ -992,6 +992,8 @@ test("Equipment presentation selects rarity, weapon ability, and supplied artwor
     assert.equal(equipmentImage({ name: "Dagger, +1", image: "dagger" }), "./img/equipment/weapons/dagger.png");
     assert.equal(equipmentImage({ name: "Adamantine Armor (Chain Shirt)", image: "armor" }), "./img/equipment/armor/chain-shirt.png");
     assert.equal(equipmentImage({ name: "Adamantine Armor (Breastplate)", image: "armor" }), "./img/equipment/art-armor.png");
+    assert.equal(equipmentImage({ name: "Musical Instrument, Flute", image: "tools" }), "./img/equipment/musical-instruments/flute.png");
+    assert.equal(equipmentImage({ name: "Musical Instrument, Pan Flute", image: "tools" }), "./img/equipment/art-tools.png");
 });
 
 test("Warhammer and mithril greatsword use their own artwork without overriding uploads", () => {
@@ -1082,7 +1084,7 @@ test("Item description-side stats omit rarity, attunement and empty properties",
             assert.deepEqual(stats.map(stat => stat.children[0].textContent),
                 ["Armor Class", "Weight", "Cost"], `${name}: ${properties}`);
             assert.deepEqual(stats.map(stat => stat.children[1].textContent),
-                [name === "Chain Shirt" ? "13 + Dex (max 2)" : "N/A", card.weight || "Not listed", card.cost || "Not listed"]);
+                [name === "Chain Shirt" ? "13 + Dex (max 2)" : "N/A", card.weight || "Not listed", card.cost || "?"]);
         }
     }
     const item = cards.find(entry => entry.name === "Pearl of Power");
@@ -1267,7 +1269,7 @@ test("Equipment image-side values omit units while accessible labels and back st
         assert.equal(front.querySelector(".equipment-coin").dataset.currency, currency);
         const back = buildEquipmentBack(card, part);
         assert.equal(back.querySelector(".equipment-back-stats").children[2].children[1].textContent, weight || "Not listed");
-        assert.equal(back.querySelector(".equipment-back-stats").children[5].children[1].textContent, cost || "Not listed");
+        assert.equal(back.querySelector(".equipment-back-stats").children[5].children[1].textContent, cost || "?");
     }
 });
 

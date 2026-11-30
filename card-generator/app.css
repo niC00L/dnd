@@ -782,6 +782,14 @@ p {
     font-weight: 600;
 }
 
+.equipment-card:has(.equipment-damage[hidden]) .back-art {
+    inset-block: 21%;
+}
+
+.equipment-card:has(.equipment-damage[hidden]):has(.equipment-feature:not([hidden]), .equipment-range:not([hidden])) .back-art {
+    inset-block: 24%;
+}
+
 .equipment-illustration {
     filter: brightness(1.4) contrast(.9);
 }
@@ -879,7 +887,6 @@ p {
 
 .equipment-back[data-card-kind="item"] .equipment-back-stats {
     min-height: 0;
-    grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr) minmax(0, .8fr);
     grid-template-rows: auto;
     padding-bottom: 3.2cqw;
 }

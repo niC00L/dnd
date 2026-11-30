@@ -51,6 +51,7 @@ Warhammer and Mithril Greatsword use original textured illustrations with
 transparent PNGs and editable SVG sources in `img/equipment/weapons`.
 Equipment illustrations are displayed brighter with softened shadows in previews
 and print to keep darker artwork readable; the original image files are unchanged.
+Items without the red Armor Class panel center their artwork vertically.
 Warhammer and Mithril Greatsword use a separate brightness and contrast
 adjustment to retain their detail while matching the other weapons.
 
@@ -101,7 +102,7 @@ Spell data, equipment data, and artwork are local files: printing does not depen
 on live source APIs.
 Magic-item compact weapon stats show the underlying weapon profile; consult
 the description for magical bonuses and additional rules. Unlisted magic-item
-prices are shown as "Not listed".
+prices are shown as "?".
 
 To refresh equipment data and SVGs, run
 `python card-generator\sync-equipment.py` from the repository root. The script
