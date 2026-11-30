@@ -20,8 +20,10 @@ const EQUIPMENT_ARTWORK = {
     "chain mail": "armor/chain-mail", "chain shirt": "armor/chain-shirt",
     "leather armor": "armor/leather-armor", "shield": "armor/shield",
     "healer's kit": "adventuring-gear/healers-kit", "thieves' tools": "adventuring-gear/thieves-tools",
+    "mithril necklace": "adventuring-gear/mithril-necklace",
     "potion of healing": "adventuring-gear/potion-of-healing",
-    "flute": "musical-instruments/flute"
+    "flute": "musical-instruments/flute",
+    "dice": "adventuring-gear/gaming-set-dice"
 };
 let equipmentEditorKey = null;
 let equipmentImageData = "";
@@ -36,7 +38,8 @@ function equipmentImage(card) {
     if (card.image_data) return card.image_data;
     const name = card.name.toLowerCase().replaceAll("\u2019", "'");
     const artwork = Object.keys(EQUIPMENT_ARTWORK).find(key => name === key
-        || name.startsWith(`${key},`) || name.startsWith(`${key} (+`) || name.endsWith(`(${key})`));
+        || name.startsWith(`${key},`) || name.startsWith(`${key} (+`) || name.endsWith(`(${key})`)
+        || name.endsWith(`, ${key}`));
     if (artwork) {
         const path = EQUIPMENT_ARTWORK[artwork];
         return `./img/equipment/${path}${path.endsWith(".svg") ? "" : ".png"}`;
@@ -50,7 +53,7 @@ function equipmentImage(card) {
 
 function equipmentCoin(cost) {
     const match = /^(\d[\d,]*(?:\.\d+)?)\s*(cp|sp|ep|gp|pp)$/i.exec((cost || "").trim());
-    if (!match) return { amount: "?", currency: "unknown", label: cost || "Not listed" };
+    if (!match) return { amount: "?", currency: "unknown", label: "?" };
     const unit = match[2].toLowerCase();
     const gold = Number(match[1].replaceAll(",", "")) * ({ cp: 0.01, sp: 0.1, ep: 0.5, gp: 1, pp: 10 })[unit];
     const currency = ["cp", "sp"].includes(unit) || (gold > 0 && gold < 1) ? "sp" : "gp";
@@ -93,12 +96,12 @@ function equipmentStats(card) {
             ["Weight", card.weight || "Not listed"],
             ["Properties", card.properties || "None"],
             ["DMG", equipmentDamage(card)],
-            ["Cost", card.cost || "Not listed"]
+            ["Cost", card.cost || "?"]
         ]
         : [
             ["Armor Class", equipmentArmorClass(card) || "N/A"],
             ["Weight", card.weight || "Not listed"],
-            ["Cost", card.cost || "Not listed"],
+            ["Cost", card.cost || "?"],
             ...(equipmentProperties(card) ? [["Properties", card.properties]] : [])
         ];
 }

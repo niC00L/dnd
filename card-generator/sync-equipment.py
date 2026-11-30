@@ -108,7 +108,7 @@ def main():
             "key": "equipment-" + row["key"], "kind": kind, "name": row["name"],
             "category": category, "rarity": row.get("rarity", {}).get("name", item_magic_rarities.get(row["name"], "Mundane")),
             "magic": is_magic, "attunement": bool(row.get("requires_attunement")),
-            "cost": f"{float(row['cost']):g} gp" if row.get("cost") and float(row["cost"]) > 0 else ("Not listed" if is_magic else "0 gp"),
+            "cost": f"{float(row['cost']):g} gp" if row.get("cost") and float(row["cost"]) > 0 else ("?" if is_magic else "0 gp"),
             "weight": f"{float(row['weight']):g} {row.get('weight_unit', 'lb')}" if row.get("weight") is not None else "Not listed",
             "damage_roll": weapon.get("damage_dice", "") if weapon else "",
             "damage_types": [weapon["damage_type"]["key"]] if weapon and weapon.get("damage_type") else [],
