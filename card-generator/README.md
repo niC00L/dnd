@@ -31,7 +31,10 @@ Use Ctrl-click (Windows) or Command-click (Mac) to select more than one type.
 The editor previews both sides of each card, including continuation cards.
 Equipment requiring attunement shows an icon on the illustrated side and an
 attunement requirement at the start of its description. Weapon mastery rules
-are labeled where they appear in the description.
+are labeled where they appear in the description. Item and armor text-side
+stats show armor class, weight, cost, and properties when present; rarity and
+attunement are not repeated in the stats. Armor class values omit the word
+"modifier" on the card.
 Descriptions are measured in the card layout before splitting. Near-fit spell
 descriptions use slightly tighter line spacing without reducing the font size;
 longer descriptions are split into continuation cards.

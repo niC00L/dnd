@@ -877,6 +877,17 @@ p {
     grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, .4fr);
 }
 
+.equipment-back[data-card-kind="item"] .equipment-back-stats {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr) minmax(0, .8fr);
+    grid-template-rows: auto;
+    padding-bottom: 3.2cqw;
+}
+
+.equipment-back[data-card-kind="item"] .equipment-properties-stat {
+    grid-column: 1 / -1;
+}
+
 .equipment-front-summary .equipment-damage {
     flex: 0 1 auto;
     width: max-content;
@@ -887,10 +898,6 @@ p {
 
 .equipment-front-summary .equipment-damage strong {
     white-space: nowrap;
-}
-
-.equipment-front-summary .equipment-armor-class strong {
-    font-size: 4cqw;
 }
 
 .equipment-armor-class small {

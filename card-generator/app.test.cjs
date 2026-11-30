@@ -878,9 +878,8 @@ test("Equipment profiles retain range, properties, mastery, armor, and magic ite
     assert.equal(bow.range_text, "150/600 ft");
     const armor = cards.find(card => card.name === "Breastplate");
     assert.match(armor.armor_class, /14/);
-    assert.equal(equipmentStats(armor).find(([label]) => label === "Armor Class")[1], armor.armor_class);
+    assert.equal(equipmentStats(armor).find(([label]) => label === "Armor Class")[1], "14 + Dex (max 2)");
     const magic = cards.find(card => card.magic && card.attunement);
-    assert.equal(equipmentStats(magic).find(([label]) => label === "Attunement")[1], "Required");
     assert.ok(magic.desc.length > 0);
     assert.equal(cards.find(card => card.name === "Potion of Healing").rarity, "Common");
     assert.equal(cards.find(card => card.name === "Spell Scroll").rarity, "Varies");
@@ -1060,31 +1059,62 @@ test("Weapon damage includes versatile dice on both sides without changing prope
     }
 });
 
-test("Weapon description-side stats swap weight and damage without changing item stats", () => {
+test("Weapon description-side stats keep their existing order", () => {
     const { buildEquipmentBack } = app();
     const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
-    for (const [name, expected] of [
-        ["Dagger", ["DMG Type", "Ability", "Weight", "Properties", "DMG", "Cost"]],
-        ["Chain Shirt", ["Rarity", "Attunement", "Armor Class", "Properties", "Weight", "Cost"]]
-    ]) {
-        const card = cards.find(entry => entry.name === name);
-        const back = buildEquipmentBack(card, { description: card.desc, continuation: false });
-        const stats = back.querySelector(".equipment-back-stats").children;
-        assert.deepEqual(stats.map(stat => stat.children[0].textContent), expected);
-        assert.equal(stats[name === "Dagger" ? 2 : 4].children[1].textContent, card.weight);
+    const card = cards.find(entry => entry.name === "Dagger");
+    const back = buildEquipmentBack(card, { description: card.desc, continuation: false });
+    const stats = back.querySelector(".equipment-back-stats").children;
+    assert.deepEqual(stats.map(stat => stat.children[0].textContent),
+        ["DMG Type", "Ability", "Weight", "Properties", "DMG", "Cost"]);
+    assert.equal(stats[2].children[1].textContent, card.weight);
+});
+
+test("Item description-side stats omit rarity, attunement and empty properties", () => {
+    const { buildEquipmentBack, getSpellCardParts } = app("half", "fold", () => true);
+    const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
+    for (const name of ["Chain Shirt", "Pearl of Power"]) {
+        const source = cards.find(entry => entry.name === name);
+        for (const properties of ["", " ", "None", "N/A", "-"]) {
+            const card = { ...source, properties };
+            const back = buildEquipmentBack(card, { description: card.desc, continuation: false });
+            const stats = back.querySelector(".equipment-back-stats").children;
+            assert.deepEqual(stats.map(stat => stat.children[0].textContent),
+                ["Armor Class", "Weight", "Cost"], `${name}: ${properties}`);
+            assert.deepEqual(stats.map(stat => stat.children[1].textContent),
+                [name === "Chain Shirt" ? "13 + Dex (max 2)" : "N/A", card.weight || "Not listed", card.cost || "Not listed"]);
+        }
+    }
+    const item = cards.find(entry => entry.name === "Pearl of Power");
+    assert.match(getSpellCardParts(item)[0].description, /Requires Attunement by a Spellcaster/);
+});
+
+test("Item description-side stats retain populated custom properties", () => {
+    const { buildEquipmentBack, getSpellCardParts } = app("half", "fold", () => true);
+    const source = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"))
+        .find(card => card.name === "Pearl of Power");
+    for (const properties of ["3 charges", "A special property with several important rules. ".repeat(4)]) {
+        const card = { ...source, key: "custom-item", properties };
+        const parts = getSpellCardParts(card);
+        const stats = buildEquipmentBack(card, parts[0]).querySelector(".equipment-back-stats").children;
+        assert.deepEqual(stats.map(stat => stat.children[0].textContent),
+            ["Armor Class", "Weight", "Cost", "Properties"]);
+        assert.equal(stats[3].children[1].textContent, properties.length > 110 ? "See description" : properties);
+        assert.ok(parts[0].description.includes(properties.trim()));
     }
 });
 
-test("Front armor badges compact Dexterity and separate caps while back stats stay complete", () => {
+test("Armor class displays modifiers without the modifier wording", () => {
     const { buildEquipmentCard, buildEquipmentBack } = app();
     const source = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"))
         .find(card => card.name === "Chain Shirt");
     const part = { description: source.desc, continuation: false };
-    for (const [armor_class, main, cap] of [
-        ["13 + Dex modifier (max 2)", "13+DEX", "(MAX 2)"],
-        ["11 + Dex modifier", "11+DEX", undefined],
-        ["16", "16", undefined],
-        ["Special armor rule", "Special armor rule", undefined]
+    for (const [armor_class, main, cap, backValue] of [
+        ["13 + Dex modifier (max 2)", "13+DEX", "(MAX 2)", "13 + Dex (max 2)"],
+        ["11 + Dex modifier", "11+DEX", undefined, "11 + Dex"],
+        ["10 + Strength MODIFIER + Dex modifier", "10 + Strength + Dex", undefined, "10 + Strength + Dex"],
+        ["16", "16", undefined, "16"],
+        ["Modifierless armor rule", "Modifierless armor rule", undefined, "Modifierless armor rule"]
     ]) {
         const card = { ...source, armor_class };
         const badge = buildEquipmentCard(card, part).querySelector(".equipment-damage");
@@ -1092,7 +1122,31 @@ test("Front armor badges compact Dexterity and separate caps while back stats st
         assert.equal(badge.children[0]?.textContent, cap);
         assert.equal(badge.getAttribute("aria-label"), `Armor Class: ${armor_class}`);
         const back = buildEquipmentBack(card, part);
-        assert.equal(back.querySelector(".equipment-back-stats").children[2].children[1].textContent, armor_class);
+        assert.equal(back.querySelector(".equipment-back-stats").children[0].children[1].textContent, backValue);
+    }
+});
+
+test("Item picture-side red panels appear only when armor class is present", () => {
+    const { buildEquipmentCard } = app();
+    const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"))
+        .filter(card => card.kind === "item");
+    let armorCount = 0;
+    for (const card of cards) {
+        const armorClass = Boolean(card.armor_class);
+        const badge = buildEquipmentCard(card, { description: card.desc, continuation: false })
+            .querySelector(".equipment-damage");
+        assert.equal(badge.hidden, !armorClass, card.name);
+        if (armorClass) {
+            armorCount++;
+            assert.equal(badge.querySelector("span").textContent, "Armor Class", card.name);
+            assert.doesNotMatch(badge.querySelector("strong").textContent, /\bmodifier\b/i, card.name);
+        }
+    }
+    assert.equal(armorCount, 110);
+    for (const armor_class of ["", "14"]) {
+        const card = { ...cards[0], armor_class };
+        assert.equal(buildEquipmentCard(card, { description: card.desc, continuation: false })
+            .querySelector(".equipment-damage").hidden, !armor_class, `custom item with AC "${armor_class}"`);
     }
 });
 

@@ -81,6 +81,10 @@ function equipmentDamage(card) {
     return versatile ? `${card.damage_roll} (${versatile[1]})` : card.damage_roll;
 }
 
+function equipmentArmorClass(card) {
+    return card.armor_class.replace(/\s+modifier\b/gi, "");
+}
+
 function equipmentStats(card) {
     return card.kind === "weapon"
         ? [
@@ -92,12 +96,10 @@ function equipmentStats(card) {
             ["Cost", card.cost || "Not listed"]
         ]
         : [
-            ["Rarity", card.rarity],
-            ["Attunement", card.attunement ? "Required" : "No"],
-            ["Armor Class", card.armor_class || "N/A"],
-            ["Properties", card.properties || card.category],
+            ["Armor Class", equipmentArmorClass(card) || "N/A"],
             ["Weight", card.weight || "Not listed"],
-            ["Cost", card.cost || "Not listed"]
+            ["Cost", card.cost || "Not listed"],
+            ...(equipmentProperties(card) ? [["Properties", card.properties]] : [])
         ];
 }
 
@@ -193,10 +195,11 @@ function buildEquipmentCard(card, part) {
     price.title = coin.label;
     element.querySelector(".equipment-coin-amount").textContent = coin.amount;
     const damage = element.querySelector(".equipment-damage");
+    damage.hidden = card.kind === "item" && !card.armor_class;
     damage.querySelector("span").textContent = card.kind === "weapon" ? card.damage_types.map(titleCase).join(" / ") || "Damage" : card.armor_class ? "Armor Class" : card.rarity;
     damage.querySelector("strong").textContent = card.kind === "weapon"
         ? card.damage_roll ? `${equipmentDamage(card)} +${equipmentAbility(card)}` : "See text"
-        : card.armor_class || (card.attunement ? "Attunement" : card.category);
+        : equipmentArmorClass(card) || (card.attunement ? "Attunement" : card.category);
     if (card.kind !== "weapon" && card.armor_class) {
         damage.classList.add("equipment-armor-class");
         damage.setAttribute("aria-label", `Armor Class: ${card.armor_class}`);
