@@ -1054,6 +1054,31 @@ test("New item cutouts cover base items and enchanted armor without overriding u
     }
 });
 
+test("Packs and calligrapher's supplies display their supplied artwork", () => {
+    const { equipmentImage, buildEquipmentCard } = app();
+    const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
+    for (const [key, artwork] of [
+        ["equipment-srd-2024_entertainers-pack", "entertainers-pack"],
+        ["equipment-srd-2024_priests-pack", "priests-pack"],
+        ["equipment-srd-2024_calligraphers-supplies", "calligraphers-supplies"]
+    ]) {
+        const card = cards.find(item => item.key === key);
+        assert.ok(card, key);
+        const path = `./img/equipment/adventuring-gear/${artwork}.png`;
+        assert.ok(existsSync(join(__dirname, path)));
+        assert.equal(equipmentImage(card), path, card.name);
+        assert.equal(buildEquipmentCard(card, { continuation: false, description: card.desc })
+            .querySelector(".equipment-illustration").src, path);
+        assert.equal(equipmentImage({ ...card, image_data: "custom-upload" }), "custom-upload");
+    }
+    assert.equal(equipmentImage({ name: "Calligrapher\u2019s Supplies", image: "tools" }),
+        "./img/equipment/adventuring-gear/calligraphers-supplies.png");
+    assert.equal(equipmentImage({ name: "Calligrapher's Supplies (25 SP)", image: "tools" }),
+        "./img/equipment/adventuring-gear/calligraphers-supplies.png");
+    assert.equal(equipmentImage({ name: "Calligrapher's Supplies (Deluxe)", image: "tools" }),
+        "./img/equipment/art-tools.png");
+});
+
 test("Weapon damage includes versatile dice on both sides without changing properties", () => {
     const { buildEquipmentCard, buildEquipmentBack, equipmentStats } = app();
     const source = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"))

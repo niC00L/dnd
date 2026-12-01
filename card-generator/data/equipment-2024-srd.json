@@ -2997,7 +2997,7 @@
   {
     "key": "equipment-srd-2024_calligraphers-supplies",
     "kind": "item",
-    "name": "Calligrapher's Supplies (10 GP)",
+    "name": "Calligrapher's Supplies",
     "category": "Tools",
     "rarity": "Mundane",
     "magic": false,

@@ -51,8 +51,9 @@ share their base item's artwork. Upload PNG, JPEG, or WebP illustrations
 (up to 2 MB) in the equipment editor to replace them. Only use artwork you have
 permission to use.
 Chain Mail, Chain Shirt, Leather Armor, and Thieves' Tools use their supplied
-cutouts, including matching armor variants. Items without a supplied cutout
-retain fallback artwork.
+cutouts, including matching armor variants. Entertainer's Pack, Priest's Pack,
+and Calligrapher's Supplies also use their supplied illustrations. Items without
+a supplied cutout retain fallback artwork.
 Warhammer and Mithril Greatsword use original textured illustrations with
 transparent PNGs and editable SVG sources in `img/equipment/weapons`.
 Equipment illustrations are displayed brighter with softened shadows in previews

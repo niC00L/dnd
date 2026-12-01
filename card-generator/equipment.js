@@ -23,7 +23,10 @@ const EQUIPMENT_ARTWORK = {
     "mithril necklace": "adventuring-gear/mithril-necklace",
     "potion of healing": "adventuring-gear/potion-of-healing",
     "flute": "musical-instruments/flute",
-    "dice": "adventuring-gear/gaming-set-dice"
+    "dice": "adventuring-gear/gaming-set-dice",
+    "entertainer's pack": "adventuring-gear/entertainers-pack",
+    "priest's pack": "adventuring-gear/priests-pack",
+    "calligrapher's supplies": "adventuring-gear/calligraphers-supplies"
 };
 let equipmentEditorKey = null;
 let equipmentImageData = "";
@@ -36,7 +39,8 @@ function isEquipment(card) {
 
 function equipmentImage(card) {
     if (card.image_data) return card.image_data;
-    const name = card.name.toLowerCase().replaceAll("\u2019", "'");
+    const name = card.name.toLowerCase().replaceAll("\u2019", "'")
+        .replace(/\s+\(\d[\d,]*(?:\.\d+)?\s*(?:cp|sp|ep|gp|pp)\)$/, "");
     const artwork = Object.keys(EQUIPMENT_ARTWORK).find(key => name === key
         || name.startsWith(`${key},`) || name.startsWith(`${key} (+`) || name.endsWith(`(${key})`)
         || name.endsWith(`, ${key}`));
