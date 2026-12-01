@@ -839,7 +839,8 @@ p {
     line-height: 1;
 }
 
-.equipment-coin[data-currency="gp"] {
+.equipment-coin[data-currency="gp"],
+.equipment-coin[data-currency="unknown"] {
     background: #c88708;
     color: #fff;
 }
@@ -886,6 +887,7 @@ p {
 }
 
 .equipment-back[data-card-kind="item"] .equipment-back-stats {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr) minmax(0, .3fr);
     min-height: 0;
     grid-template-rows: auto;
     padding-bottom: 3.2cqw;
@@ -905,6 +907,16 @@ p {
 
 .equipment-front-summary .equipment-damage strong {
     white-space: nowrap;
+}
+
+.equipment-front-summary .equipment-featured-stat {
+    max-width: 68%;
+    overflow-wrap: anywhere;
+}
+
+.equipment-front-summary .equipment-featured-stat strong {
+    white-space: normal;
+    text-wrap: pretty;
 }
 
 .equipment-armor-class small {

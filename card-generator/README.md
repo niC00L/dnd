@@ -24,17 +24,23 @@ records with unique keys; use an empty array (`[]`) for no additional records.
 
 Use **+ Custom card** on a tab to create that kind of card. Equipment supports
 damage, range, properties/charges, mastery, armor class, rarity, attunement,
-cost, weight, descriptions, and illustrations. **Customize** beside built-in
-equipment creates an editable custom copy without modifying the library.
+cost, weight, a featured stat label and value, descriptions, and illustrations.
+Items without Armor Class show their curated featured stat on both sides: in
+the red panel on the illustrated side and beside weight and cost on the text side.
+Both armor footers show **Armor** above **Light**, **Medium**, **Heavy**, or
+**Shield**. For custom armor with a unique name, set its category to
+`Light Armor`, `Medium Armor`, `Heavy Armor`, or `Shield` to specify the type.
+**Customize** beside built-in equipment creates an editable custom copy without
+modifying the library.
 Spell and weapon editors support multiple damage types, including Magical.
 Use Ctrl-click (Windows) or Command-click (Mac) to select more than one type.
 The editor previews both sides of each card, including continuation cards.
 Equipment requiring attunement shows an icon on the illustrated side and an
 attunement requirement at the start of its description. Weapon mastery rules
 are labeled where they appear in the description. Item and armor text-side
-stats show armor class, weight, cost, and properties when present; rarity and
-attunement are not repeated in the stats. Armor class values omit the word
-"modifier" on the card.
+stats show Armor Class or a featured stat, plus weight, cost, and properties
+when present; rarity and attunement are not repeated in the stats. Armor Class
+values omit the word "modifier" on the card.
 Descriptions are measured in the card layout before splitting. Near-fit spell
 descriptions use slightly tighter line spacing without reducing the font size;
 longer descriptions are split into continuation cards.
@@ -51,7 +57,8 @@ Warhammer and Mithril Greatsword use original textured illustrations with
 transparent PNGs and editable SVG sources in `img/equipment/weapons`.
 Equipment illustrations are displayed brighter with softened shadows in previews
 and print to keep darker artwork readable; the original image files are unchanged.
-Items without the red Armor Class panel center their artwork vertically.
+Custom items with neither Armor Class nor a featured value omit the red panel
+and center their artwork vertically.
 Warhammer and Mithril Greatsword use a separate brightness and contrast
 adjustment to retain their detail while matching the other weapons.
 
@@ -102,7 +109,7 @@ Spell data, equipment data, and artwork are local files: printing does not depen
 on live source APIs.
 Magic-item compact weapon stats show the underlying weapon profile; consult
 the description for magical bonuses and additional rules. Unlisted magic-item
-prices are shown as "?".
+prices are shown as "?" on a gold coin.
 
 To refresh equipment data and SVGs, run
 `python card-generator\sync-equipment.py` from the repository root. The script

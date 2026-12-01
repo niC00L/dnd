@@ -885,6 +885,22 @@ test("Equipment profiles retain range, properties, mastery, armor, and magic ite
     assert.equal(cards.find(card => card.name === "Spell Scroll").rarity, "Varies");
 });
 
+test("Every item without Armor Class has a featured stat", () => {
+    const { equipmentStats } = app();
+    const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
+    const customCards = JSON.parse(readFileSync(join(__dirname, "data", "custom-equipment.json"), "utf8"));
+    const items = [...cards, ...customCards].filter(card => card.kind === "item" && !card.armor_class);
+    assert.ok(items.length > 0);
+    for (const card of items) {
+        assert.ok(card.feature_label?.trim(), `${card.name}: missing feature label`);
+        assert.ok(card.feature_value?.trim(), `${card.name}: missing feature value`);
+        assert.ok(card.feature_value.length <= 55, `${card.name}: featured stat is too long`);
+        const [label, value] = equipmentStats(card)[0];
+        assert.equal(label, card.feature_label, card.name);
+        assert.equal(value, card.feature_value, card.name);
+    }
+});
+
 test("Sword of Xenu's glory loads as a relic with longsword stats, constant light, and its own artwork", async () => {
     const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
     const { loadEquipment, equipmentImage, buildEquipmentCard, buildEquipmentBack } = app(
@@ -1073,7 +1089,7 @@ test("Weapon description-side stats keep their existing order", () => {
 });
 
 test("Item description-side stats omit rarity, attunement and empty properties", () => {
-    const { buildEquipmentBack, getSpellCardParts } = app("half", "fold", () => true);
+    const { buildEquipmentBack, equipmentStats, getSpellCardParts } = app("half", "fold", () => true);
     const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
     for (const name of ["Chain Shirt", "Pearl of Power"]) {
         const source = cards.find(entry => entry.name === name);
@@ -1081,10 +1097,11 @@ test("Item description-side stats omit rarity, attunement and empty properties",
             const card = { ...source, properties };
             const back = buildEquipmentBack(card, { description: card.desc, continuation: false });
             const stats = back.querySelector(".equipment-back-stats").children;
+            const primaryStat = equipmentStats(card)[0];
             assert.deepEqual(stats.map(stat => stat.children[0].textContent),
-                ["Armor Class", "Weight", "Cost"], `${name}: ${properties}`);
+                [primaryStat[0], "Weight", "Cost"], `${name}: ${properties}`);
             assert.deepEqual(stats.map(stat => stat.children[1].textContent),
-                [name === "Chain Shirt" ? "13 + Dex (max 2)" : "N/A", card.weight || "Not listed", card.cost || "?"]);
+                [primaryStat[1], card.weight || "Not listed", card.cost || "?"]);
         }
     }
     const item = cards.find(entry => entry.name === "Pearl of Power");
@@ -1100,9 +1117,28 @@ test("Item description-side stats retain populated custom properties", () => {
         const parts = getSpellCardParts(card);
         const stats = buildEquipmentBack(card, parts[0]).querySelector(".equipment-back-stats").children;
         assert.deepEqual(stats.map(stat => stat.children[0].textContent),
-            ["Armor Class", "Weight", "Cost", "Properties"]);
+            [source.feature_label, "Weight", "Cost", "Properties"]);
         assert.equal(stats[3].children[1].textContent, properties.length > 110 ? "See description" : properties);
         assert.ok(parts[0].description.includes(properties.trim()));
+    }
+});
+
+test("Both armor footers distinguish armor types, including magic variants and shields", () => {
+    const { buildEquipmentCard, buildEquipmentBack } = app();
+    const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"));
+    for (const [name, type] of [
+        ["Studded Leather Armor", "Light"], ["Dwarven Half Plate", "Medium"],
+        ["Adamantine Armor (Chain Mail)", "Heavy"], ["Armor of Invulnerability", "Heavy"],
+        ["Spellguard Shield", "Shield"]
+    ]) {
+        const card = cards.find(entry => entry.name === name);
+        const part = { description: card.desc, continuation: false };
+        const front = buildEquipmentCard(card, part);
+        const back = buildEquipmentBack(card, part);
+        assert.equal(front.querySelector(".equipment-footer strong").textContent, "ARMOR", name);
+        assert.equal(front.querySelector(".equipment-category").textContent, type, name);
+        assert.equal(back.querySelector(".equipment-back-footer strong").textContent, "Armor", name);
+        assert.equal(back.querySelector(".equipment-back-footer span").textContent, type, name);
     }
 });
 
@@ -1128,7 +1164,7 @@ test("Armor class displays modifiers without the modifier wording", () => {
     }
 });
 
-test("Item picture-side red panels appear only when armor class is present", () => {
+test("Item picture-side red panels show Armor Class or the item's featured stat", () => {
     const { buildEquipmentCard } = app();
     const cards = JSON.parse(readFileSync(join(__dirname, "data", "equipment-2024-srd.json"), "utf8"))
         .filter(card => card.kind === "item");
@@ -1137,11 +1173,14 @@ test("Item picture-side red panels appear only when armor class is present", () 
         const armorClass = Boolean(card.armor_class);
         const badge = buildEquipmentCard(card, { description: card.desc, continuation: false })
             .querySelector(".equipment-damage");
-        assert.equal(badge.hidden, !armorClass, card.name);
+        assert.equal(badge.hidden, false, card.name);
         if (armorClass) {
             armorCount++;
             assert.equal(badge.querySelector("span").textContent, "Armor Class", card.name);
             assert.doesNotMatch(badge.querySelector("strong").textContent, /\bmodifier\b/i, card.name);
+        } else {
+            assert.equal(badge.querySelector("span").textContent, card.feature_label, card.name);
+            assert.equal(badge.querySelector("strong").textContent, card.feature_value, card.name);
         }
     }
     assert.equal(armorCount, 110);
@@ -1375,7 +1414,8 @@ test("Equipment validation rejects unsafe uploads and malformed custom cards", (
     for (const change of [
         { kind: "spell" }, { name: "" }, { desc: "" }, { image: "../other" },
         { image_data: "https://example.com/image.png" }, { image_data: "data:image/svg+xml;base64,PHN2Zz4=" },
-        { damage_types: ["not-a-type"] }, { attunement: "yes" }
+        { damage_types: ["not-a-type"] }, { attunement: "yes" },
+        { feature_label: "x".repeat(61) }, { feature_value: "x".repeat(301) }
     ]) assert.equal(isCustomEquipment({ ...card, ...change }), false, JSON.stringify(change));
     const upload = { ...card, image_data: "data:image/png;base64,aGVsbG8=" };
     assert.equal(isCustomEquipment(upload), true);

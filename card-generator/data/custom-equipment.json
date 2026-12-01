@@ -60,6 +60,8 @@
     "properties": "",
     "mastery": "",
     "armor_class": "",
+    "feature_label": "Uses",
+    "feature_value": "3 per Long Rest",
     "weapon_type": "",
     "desc": "Wearer has sometimes visions of the future or distant events. These visions grant the wearer to anticipate upcoming threats and make advantage or disadvantage on relevant rolls. This can be used 3 times per Long Rest.",
     "image": "gem",

@@ -247,7 +247,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_airship/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A magical flying vessel capable of air travel"
   },
   {
     "key": "equipment-srd-2024_alchemists-fire",
@@ -297,7 +299,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_alchemists-supplies/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a substance, or start a fire"
   },
   {
     "key": "equipment-srd-2024_ammunition-plus-one",
@@ -747,7 +751,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_amulet-of-health/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Constitution becomes 19"
   },
   {
     "key": "equipment-srd-2024_amulet-of-proof-against-detection-and-location",
@@ -772,7 +778,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_amulet-of-proof-against-detection-and-location/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Blocks Divination targeting and magical scrying"
   },
   {
     "key": "equipment-srd-2024_amulet-of-the-planes",
@@ -797,7 +805,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_amulet-of-the-planes/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Plane Shift; failed check sends nearby group at random"
   },
   {
     "key": "equipment-srd-2024_animated-shield",
@@ -822,7 +832,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_animated-shield/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Use Bonus action: cause it to animate"
   },
   {
     "key": "equipment-srd-2024_antitoxin",
@@ -847,7 +859,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_antitoxin/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Advantage vs. Poisoned for 1 hour"
   },
   {
     "key": "equipment-srd-2024_apparatus-of-the-crab",
@@ -872,7 +886,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_apparatus-of-the-crab/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Drivable underwater vehicle; seats two Medium creatures"
   },
   {
     "key": "equipment-srd-2024_armor-of-invulnerability",
@@ -897,7 +913,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_armor-of-invulnerability/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Have Resistance to Bludgeoning, Piercing"
   },
   {
     "key": "equipment-srd-2024_armor-of-resistance-breastplate",
@@ -1522,7 +1540,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_arrow-catching-shield/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Gain a +2 bonus to Armor Class against ranged attack"
   },
   {
     "key": "equipment-srd-2024_arrows-20",
@@ -1547,7 +1567,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_arrows-20/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Ammunition for weapons that use arrows"
   },
   {
     "key": "equipment-srd-2024_backpack",
@@ -1572,7 +1594,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_backpack/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "A Backpack holds up to 30 pounds within 1 cubic foot"
   },
   {
     "key": "equipment-srd-2024_bag-of-beans",
@@ -1597,7 +1621,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_bag-of-beans/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "3d4 beans; blast or plant for varied effects"
   },
   {
     "key": "equipment-srd-2024_bag-of-devouring",
@@ -1622,7 +1648,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_bag-of-devouring/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Devours animal or vegetable matter placed inside"
   },
   {
     "key": "equipment-srd-2024_bag-of-holding",
@@ -1647,7 +1675,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_bag-of-holding/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Holds 500 lb or 64 cu ft"
   },
   {
     "key": "equipment-srd-2024_bag-of-tricks",
@@ -1672,7 +1702,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_bag-of-tricks/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Pull up to 3/day to summon a friendly creature"
   },
   {
     "key": "equipment-srd-2024_ball-bearings",
@@ -1697,7 +1729,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_ball-bearings/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "10-ft square; DC 10 or fall Prone"
   },
   {
     "key": "equipment-srd-2024_barrel",
@@ -1722,7 +1756,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_barrel/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "A Barrel holds up to 40 gallons of liquid or up to 4"
   },
   {
     "key": "equipment-srd-2024_basket",
@@ -1747,7 +1783,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_basket/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "A Basket holds up to 40 pounds within 2 cubic feet"
   },
   {
     "key": "equipment-srd-2024_battleaxe",
@@ -1880,7 +1918,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_bead-of-force/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "10-ft radius; DC 15 Dex or 5d4 Force and trapped"
   },
   {
     "key": "equipment-srd-2024_bedroll",
@@ -1905,7 +1945,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_bedroll/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "A Bedroll sleeps one Small or Medium creature"
   },
   {
     "key": "equipment-srd-2024_bell",
@@ -1930,7 +1972,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_bell/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "a Bell produces a sound that can be heard up to 60"
   },
   {
     "key": "equipment-srd-2024_belt-of-dwarvenkind",
@@ -1955,7 +1999,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_belt-of-dwarvenkind/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Con +2; Dwarvish; non-dwarves gain poison resistance"
   },
   {
     "key": "equipment-srd-2024_belt-of-giant-strength-cloud",
@@ -1980,7 +2026,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_belt-of-giant-strength-cloud/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Strength becomes 27 for wear duration"
   },
   {
     "key": "equipment-srd-2024_belt-of-giant-strength-fire",
@@ -2005,7 +2053,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_belt-of-giant-strength-fire/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Strength becomes 25 for wear duration"
   },
   {
     "key": "equipment-srd-2024_belt-of-giant-strength-frost-or-stone",
@@ -2030,7 +2080,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_belt-of-giant-strength-frost-or-stone/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Strength becomes 23 for wear duration"
   },
   {
     "key": "equipment-srd-2024_belt-of-giant-strength-hill",
@@ -2055,7 +2107,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_belt-of-giant-strength-hill/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Strength becomes 21 for wear duration"
   },
   {
     "key": "equipment-srd-2024_belt-of-giant-strength-storm",
@@ -2080,7 +2134,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_belt-of-giant-strength-storm/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Strength becomes 29 for wear duration"
   },
   {
     "key": "equipment-srd-2024_berserker-battleaxe",
@@ -2186,7 +2242,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_blanket/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Have Advantage on saving throws against extreme cold"
   },
   {
     "key": "equipment-srd-2024_block-and-tackle",
@@ -2211,7 +2269,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_block-and-tackle/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Hoist up to 4? your normal lift"
   },
   {
     "key": "equipment-srd-2024_blowgun",
@@ -2344,7 +2404,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_bolts-20/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Ammunition for weapons that use bolts"
   },
   {
     "key": "equipment-srd-2024_book",
@@ -2369,7 +2431,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_book/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "+5 to topic checks (Arcana, History, Nature, Religion)"
   },
   {
     "key": "equipment-srd-2024_boots-of-elvenkind",
@@ -2394,7 +2458,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_boots-of-elvenkind/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Silent steps; Advantage on Stealth"
   },
   {
     "key": "equipment-srd-2024_boots-of-levitation",
@@ -2419,7 +2485,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_boots-of-levitation/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Can cast Levitate on yourself"
   },
   {
     "key": "equipment-srd-2024_boots-of-speed",
@@ -2444,7 +2512,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_boots-of-speed/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Double Speed; opportunity attacks Disadvantage (10 min)"
   },
   {
     "key": "equipment-srd-2024_boots-of-striding-and-springing",
@@ -2469,7 +2539,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_boots-of-striding-and-springing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "30-ft Speed; jump 30 ft for 10 ft movement"
   },
   {
     "key": "equipment-srd-2024_boots-of-the-winterlands",
@@ -2494,7 +2566,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_boots-of-the-winterlands/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Cold resistance; ignore ice and snow Difficult Terrain"
   },
   {
     "key": "equipment-srd-2024_bottle-glass",
@@ -2519,7 +2593,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_bottle-glass/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Holds up to 0.5 pints"
   },
   {
     "key": "equipment-srd-2024_bowl-of-commanding-water-elementals",
@@ -2544,7 +2620,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_bowl-of-commanding-water-elementals/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Summon a commanded Water Elemental for up to 1 hour"
   },
   {
     "key": "equipment-srd-2024_bracers-of-archery",
@@ -2569,7 +2647,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_bracers-of-archery/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Longbow/Shortbow proficiency; +2 damage"
   },
   {
     "key": "equipment-srd-2024_bracers-of-defense",
@@ -2594,7 +2674,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_bracers-of-defense/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Gain a +2 bonus to Armor Class if you are wearing no"
   },
   {
     "key": "equipment-srd-2024_brazier-of-commanding-fire-elementals",
@@ -2619,7 +2701,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_brazier-of-commanding-fire-elementals/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Summon a commanded Fire Elemental for up to 1 hour"
   },
   {
     "key": "equipment-srd-2024_breastplate",
@@ -2744,7 +2828,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_brewers-supplies/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Detect poisoned drink, or identify alcohol"
   },
   {
     "key": "equipment-srd-2024_brooch-of-shielding",
@@ -2769,7 +2855,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_brooch-of-shielding/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Have Resistance to Force damage"
   },
   {
     "key": "equipment-srd-2024_broom-of-flying",
@@ -2794,7 +2882,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_broom-of-flying/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Fly 50 ft; 30 ft when carrying over 200 lb"
   },
   {
     "key": "equipment-srd-2024_bucket",
@@ -2819,7 +2909,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_bucket/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "A Bucket holds up to half a cubic foot of contents"
   },
   {
     "key": "equipment-srd-2024_bullets-firearm-10",
@@ -2844,7 +2936,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_bullets-firearm-10/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Ammunition for weapons that use bullets, firearm"
   },
   {
     "key": "equipment-srd-2024_bullets-sling-20",
@@ -2869,7 +2963,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_bullets-sling-20/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Ammunition for weapons that use bullets, sling"
   },
   {
     "key": "equipment-srd-2024_burglars-pack",
@@ -2894,7 +2990,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_burglars-pack/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Contents",
+    "feature_value": "Backpack, Ball Bearings, Bell, 10 Candles"
   },
   {
     "key": "equipment-srd-2024_calligraphers-supplies",
@@ -2919,7 +3017,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_calligraphers-supplies/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Write forgery-resistant text (DC 15)"
   },
   {
     "key": "equipment-srd-2024_caltrops",
@@ -2944,7 +3044,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_caltrops/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "5-ft square; DC 15 or 1 piercing and Speed 0"
   },
   {
     "key": "equipment-srd-2024_camel",
@@ -2969,7 +3071,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_camel/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A desert-dwelling mount capable of carrying heavy loads"
   },
   {
     "key": "equipment-srd-2024_candle",
@@ -2994,7 +3098,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_candle/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Light",
+    "feature_value": "Bright light 5 ft; dim light 5 ft farther (1 hour)"
   },
   {
     "key": "equipment-srd-2024_candle-of-invocation",
@@ -3019,7 +3125,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_candle-of-invocation/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "D20 Advantage; Cleric/Druid cast 1st-level spells free"
   },
   {
     "key": "equipment-srd-2024_cape-of-the-mountebank",
@@ -3044,7 +3152,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_cape-of-the-mountebank/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Can use it to cast Dimension Door as a Magic action"
   },
   {
     "key": "equipment-srd-2024_carpenters-tools",
@@ -3069,7 +3179,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_carpenters-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Seal or pry open a door or container"
   },
   {
     "key": "equipment-srd-2024_carpet-of-flying",
@@ -3094,7 +3206,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_carpet-of-flying/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Command-word flight; carries up to 2? its weight"
   },
   {
     "key": "equipment-srd-2024_carriage",
@@ -3119,7 +3233,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_carriage/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "Horse-drawn, four-wheeled passenger transport"
   },
   {
     "key": "equipment-srd-2024_cart",
@@ -3144,7 +3260,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_cart/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "Single-horse, two-wheeled cargo transport"
   },
   {
     "key": "equipment-srd-2024_cartographers-tools",
@@ -3169,7 +3287,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_cartographers-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Draft a map of a small area"
   },
   {
     "key": "equipment-srd-2024_case-crossbow-bolt",
@@ -3194,7 +3314,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_case-crossbow-bolt/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "A Crossbow Bolt Case holds up to 20 Bolts"
   },
   {
     "key": "equipment-srd-2024_case-map-or-scroll",
@@ -3219,7 +3341,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_case-map-or-scroll/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Holds 10 paper sheets or 5 parchment sheets"
   },
   {
     "key": "equipment-srd-2024_censer-of-controlling-air-elementals",
@@ -3244,7 +3368,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_censer-of-controlling-air-elementals/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Use Magic action: summon an Air Elemental"
   },
   {
     "key": "equipment-srd-2024_chain",
@@ -3269,7 +3395,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_chain/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Bind a qualifying creature; bound legs cause Restrained"
   },
   {
     "key": "equipment-srd-2024_chain-mail",
@@ -3494,7 +3622,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_chariot/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "Horse-drawn vehicle designed for speed and combat"
   },
   {
     "key": "equipment-srd-2024_chest",
@@ -3519,7 +3649,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_chest/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "A Chest holds up to 12 cubic feet of contents"
   },
   {
     "key": "equipment-srd-2024_chime-of-opening",
@@ -3544,7 +3676,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_chime-of-opening/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Can strike the chime to cast Knock"
   },
   {
     "key": "equipment-srd-2024_circlet-of-blasting",
@@ -3569,7 +3703,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_circlet-of-blasting/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Can cast Scorching Ray with it"
   },
   {
     "key": "equipment-srd-2024_climbers-kit",
@@ -3594,7 +3730,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_climbers-kit/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Anchor: limit falls and movement to 25 ft"
   },
   {
     "key": "equipment-srd-2024_cloak-of-arachnida",
@@ -3619,7 +3757,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_cloak-of-arachnida/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Poison resistance; spider climb; pass through webs"
   },
   {
     "key": "equipment-srd-2024_cloak-of-displacement",
@@ -3644,7 +3784,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_cloak-of-displacement/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Attackers have Disadvantage until you take damage"
   },
   {
     "key": "equipment-srd-2024_cloak-of-elvenkind",
@@ -3669,7 +3811,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_cloak-of-elvenkind/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Stealth Advantage; Perception to spot you Disadv."
   },
   {
     "key": "equipment-srd-2024_cloak-of-protection",
@@ -3694,7 +3838,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_cloak-of-protection/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Gain a +1 bonus to Armor Class"
   },
   {
     "key": "equipment-srd-2024_cloak-of-the-bat",
@@ -3719,7 +3865,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_cloak-of-the-bat/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Fly 40 ft in dim light or darkness"
   },
   {
     "key": "equipment-srd-2024_cloak-of-the-manta-ray",
@@ -3744,7 +3892,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_cloak-of-the-manta-ray/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Breathe underwater; Swim Speed 60 ft"
   },
   {
     "key": "equipment-srd-2024_clothes-fine",
@@ -3769,7 +3919,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_clothes-fine/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Required attire for some events and locations"
   },
   {
     "key": "equipment-srd-2024_clothes-travelers",
@@ -3794,7 +3946,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_clothes-travelers/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Traveler's Clothes are resilient garments designed for"
   },
   {
     "key": "equipment-srd-2024_club",
@@ -3927,7 +4081,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_cobblers-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Modify footwear to give Advantage on the wearer's next"
   },
   {
     "key": "equipment-srd-2024_component-pouch",
@@ -3952,7 +4108,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_component-pouch/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Holds non-costly Material spell components"
   },
   {
     "key": "equipment-srd-2024_cooks-utensils",
@@ -3977,7 +4135,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_cooks-utensils/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Improve flavor or detect spoiled/poisoned food"
   },
   {
     "key": "equipment-srd-2024_costume",
@@ -4002,7 +4162,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_costume/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Have Advantage on any ability check you make to"
   },
   {
     "key": "equipment-srd-2024_crowbar",
@@ -4027,7 +4189,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_crowbar/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Using a Crowbar gives you Advantage on Strength checks"
   },
   {
     "key": "equipment-srd-2024_crystal-ball",
@@ -4052,7 +4216,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_crystal-ball/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Cast Scrying (save DC 17)"
   },
   {
     "key": "equipment-srd-2024_crystal-ball-of-mind-reading",
@@ -4077,7 +4243,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_crystal-ball-of-mind-reading/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Scrying plus Detect Thoughts via sensor (DC 17)"
   },
   {
     "key": "equipment-srd-2024_crystal-ball-of-telepathy",
@@ -4102,7 +4270,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_crystal-ball-of-telepathy/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Scrying; telepathy and Suggestion via sensor"
   },
   {
     "key": "equipment-srd-2024_crystal-ball-of-true-seeing",
@@ -4127,7 +4297,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_crystal-ball-of-true-seeing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Truesight 120 ft centered on Scrying sensor"
   },
   {
     "key": "equipment-srd-2024_cube-of-force",
@@ -4152,7 +4324,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_cube-of-force/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "10 charges; cast defensive spells from cube faces"
   },
   {
     "key": "equipment-srd-2024_cubic-gate",
@@ -4177,7 +4351,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_cubic-gate/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "3 charges; cast Gate or Plane Shift"
   },
   {
     "key": "equipment-srd-2024_dagger",
@@ -4578,7 +4754,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_decanter-of-endless-water/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Pours 1, 5, or 30 gallons per turn"
   },
   {
     "key": "equipment-srd-2024_deck-of-illusions",
@@ -4603,7 +4781,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_deck-of-illusions/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Draw a random card to create a creature illusion"
   },
   {
     "key": "equipment-srd-2024_defender",
@@ -5979,7 +6159,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_dimensional-shackles/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Use Utilize action: place these shackles on a creature"
   },
   {
     "key": "equipment-srd-2024_diplomats-pack",
@@ -6004,7 +6186,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_diplomats-pack/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Contents",
+    "feature_value": "Chest, Fine Clothes, Ink, 5 Ink Pens"
   },
   {
     "key": "equipment-srd-2024_disguise-kit",
@@ -6029,7 +6213,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_disguise-kit/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Apply makeup"
   },
   {
     "key": "equipment-srd-2024_dragon-orb",
@@ -6054,7 +6240,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_dragon-orb/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Peer into orb to control it; risk being charmed"
   },
   {
     "key": "equipment-srd-2024_dragon-scale-mail",
@@ -6079,7 +6267,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_dragon-scale-mail/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "+1 AC; advantage vs. dragon breath of its type"
   },
   {
     "key": "equipment-srd-2024_dragon-slayer",
@@ -6129,7 +6319,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_druidic-focus-sprig-of-mistletoe/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Spellcasting focus for a Druid or Ranger"
   },
   {
     "key": "equipment-srd-2024_druidic-focus-wooden-staff",
@@ -6154,7 +6346,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_druidic-focus-wooden-staff/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Druid/Ranger spellcasting focus; also a Quarterstaff"
   },
   {
     "key": "equipment-srd-2024_druidic-focus-yew-wand",
@@ -6179,7 +6373,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_druidic-focus-yew-wand/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Spellcasting focus for a Druid or Ranger"
   },
   {
     "key": "equipment-srd-2024_dungeoneers-pack",
@@ -6204,7 +6400,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_dungeoneers-pack/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Contents",
+    "feature_value": "Backpack, Caltrops, Crowbar, 2 flasks of Oil"
   },
   {
     "key": "equipment-srd-2024_dust-of-disappearance",
@@ -6229,7 +6427,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_dust-of-disappearance/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "10-ft emanation turns creatures and objects Invisible"
   },
   {
     "key": "equipment-srd-2024_dust-of-dryness",
@@ -6254,7 +6454,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_dust-of-dryness/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Turn up to a 15-ft cube of water into a pellet"
   },
   {
     "key": "equipment-srd-2024_dust-of-sneezing-and-choking",
@@ -6279,7 +6481,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_dust-of-sneezing-and-choking/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "30-ft emanation; DC 15 Con save or incapacitated"
   },
   {
     "key": "equipment-srd-2024_dwarven-half-plate",
@@ -6379,7 +6583,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_efficient-quiver/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "60 arrows, 18 javelins, and 6 long objects"
   },
   {
     "key": "equipment-srd-2024_efreeti-bottle",
@@ -6404,7 +6610,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_efreeti-bottle/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Opening summons an Efreeti; its reaction varies"
   },
   {
     "key": "equipment-srd-2024_elemental-gem",
@@ -6429,7 +6637,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_elemental-gem/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Break gem to summon a commanded Elemental"
   },
   {
     "key": "equipment-srd-2024_elephant",
@@ -6454,7 +6664,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_elephant/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A massive mount capable of carrying extremely heavy"
   },
   {
     "key": "equipment-srd-2024_elven-chain-mail",
@@ -6529,7 +6741,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_entertainers-pack/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Contents",
+    "feature_value": "Backpack, Bedroll, Bell, Bullseye Lantern"
   },
   {
     "key": "equipment-srd-2024_eversmoking-bottle",
@@ -6554,7 +6768,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_eversmoking-bottle/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Open to fill a growing area with heavy obscurement"
   },
   {
     "key": "equipment-srd-2024_explorers-pack",
@@ -6579,7 +6795,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_explorers-pack/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Contents",
+    "feature_value": "Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations"
   },
   {
     "key": "equipment-srd-2024_eyes-of-charming",
@@ -6604,7 +6822,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_eyes-of-charming/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "Can expend 1 or more charges to cast Charm Person"
   },
   {
     "key": "equipment-srd-2024_eyes-of-minute-seeing",
@@ -6629,7 +6849,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_eyes-of-minute-seeing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Investigation Advantage within 1 ft; Darkvision 1 ft"
   },
   {
     "key": "equipment-srd-2024_eyes-of-the-eagle",
@@ -6654,7 +6876,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_eyes-of-the-eagle/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Advantage on sight-based Perception; see distant detail"
   },
   {
     "key": "equipment-srd-2024_feather-token-anchor",
@@ -6679,7 +6903,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_feather-token-anchor/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Fix a boat or ship in place for 24 hours"
   },
   {
     "key": "equipment-srd-2024_feather-token-bird",
@@ -6704,7 +6930,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_feather-token-bird/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Nonattacking Roc; carries 500 lb up to 144 mi/day"
   },
   {
     "key": "equipment-srd-2024_feather-token-fan",
@@ -6729,7 +6957,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_feather-token-fan/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Ship sails gain 5 mph for 8 hours"
   },
   {
     "key": "equipment-srd-2024_feather-token-swan-boat",
@@ -6754,7 +6984,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_feather-token-swan-boat/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Summon a 50-ft swan boat; 6 mph for 24 hours"
   },
   {
     "key": "equipment-srd-2024_feather-token-tree",
@@ -6779,7 +7011,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_feather-token-tree/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Grow a 60-ft oak tree outdoors"
   },
   {
     "key": "equipment-srd-2024_feather-token-whip",
@@ -6804,7 +7038,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_feather-token-whip/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Floating whip: +9 attack, 1d6+5 Force damage"
   },
   {
     "key": "equipment-srd-2024_feed-per-day",
@@ -6829,7 +7065,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_feed-per-day/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Daily feed for a mount"
   },
   {
     "key": "equipment-srd-2024_figurine-of-wondrous-power-bronze-griffon",
@@ -6854,7 +7092,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_figurine-of-wondrous-power-bronze-griffon/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Becomes a Griffon for 6 hours; recharge 5 days"
   },
   {
     "key": "equipment-srd-2024_figurine-of-wondrous-power-ebony-fly",
@@ -6879,7 +7119,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_figurine-of-wondrous-power-ebony-fly/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Giant Fly mount for 12 hours; recharge 2 days"
   },
   {
     "key": "equipment-srd-2024_figurine-of-wondrous-power-golden-lions",
@@ -6904,7 +7146,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_figurine-of-wondrous-power-golden-lions/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Two Lion forms; each lasts 1 hour, recharge 7 days"
   },
   {
     "key": "equipment-srd-2024_figurine-of-wondrous-power-ivory-goats",
@@ -6929,7 +7173,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_figurine-of-wondrous-power-ivory-goats/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Three goat forms: mount, fear aura, or magic horns"
   },
   {
     "key": "equipment-srd-2024_figurine-of-wondrous-power-marble-elephant",
@@ -6954,7 +7200,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_figurine-of-wondrous-power-marble-elephant/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Becomes an Elephant for 24 hours; recharge 7 days"
   },
   {
     "key": "equipment-srd-2024_figurine-of-wondrous-power-obsidian-stead",
@@ -6979,7 +7227,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_figurine-of-wondrous-power-obsidian-stead/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Nightmare mount for 24 hours; may ignore orders"
   },
   {
     "key": "equipment-srd-2024_figurine-of-wondrous-power-onyx-dog",
@@ -7004,7 +7254,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_figurine-of-wondrous-power-onyx-dog/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Mastiff for 6 hours; speaks Common, 60-ft Blindsight"
   },
   {
     "key": "equipment-srd-2024_figurine-of-wondrous-power-serpentine-owl",
@@ -7029,7 +7281,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_figurine-of-wondrous-power-serpentine-owl/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Giant Owl for 8 hours; telepathic on same plane"
   },
   {
     "key": "equipment-srd-2024_figurine-of-wondrous-power-silver-raven",
@@ -7054,7 +7308,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_figurine-of-wondrous-power-silver-raven/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Raven for 12 hours; can cast Animal Messenger"
   },
   {
     "key": "equipment-srd-2024_flail",
@@ -7970,7 +8226,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_flask/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "A Flask holds up to 1 pint"
   },
   {
     "key": "equipment-srd-2024_folding-boat",
@@ -7995,7 +8253,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_folding-boat/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Unfolds into a rowboat, keelboat, or sailing ship"
   },
   {
     "key": "equipment-srd-2024_forgery-kit",
@@ -8020,7 +8280,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_forgery-kit/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Mimic 10 or fewer words of someone else's handwriting"
   },
   {
     "key": "equipment-srd-2024_frost-brand-glaive",
@@ -8207,7 +8469,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_galley/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "A large warship propelled by oars and sails"
   },
   {
     "key": "equipment-srd-2024_gaming-set-dice",
@@ -8232,7 +8496,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_gaming-set-dice/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Discern cheating, or win"
   },
   {
     "key": "equipment-srd-2024_gaming-set-dragonchess",
@@ -8257,7 +8523,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_gaming-set-dragonchess/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Discern an opponent's mood"
   },
   {
     "key": "equipment-srd-2024_gaming-set-playing-cards",
@@ -8282,7 +8550,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_gaming-set-playing-cards/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Discern an opponent's mood"
   },
   {
     "key": "equipment-srd-2024_gaming-set-three-dragon-ante",
@@ -8307,7 +8577,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_gaming-set-three-dragon-ante/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Discern an opponent's mood"
   },
   {
     "key": "equipment-srd-2024_gauntlets-of-ogre-power",
@@ -8332,7 +8604,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_gauntlets-of-ogre-power/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Strength becomes 19"
   },
   {
     "key": "equipment-srd-2024_gem-of-brightness",
@@ -8357,7 +8631,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_gem-of-brightness/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "50 charges; blinding flashes or bright light"
   },
   {
     "key": "equipment-srd-2024_gem-of-seeing",
@@ -8382,7 +8658,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_gem-of-seeing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Truesight 120 ft through gem for 10 minutes"
   },
   {
     "key": "equipment-srd-2024_giant-slayer-battleaxe",
@@ -9622,7 +9900,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_glamoured-studded-leather/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Gain a +1 bonus to Armor Class"
   },
   {
     "key": "equipment-srd-2024_glassblowers-tools",
@@ -9647,7 +9927,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_glassblowers-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Discern what a glass object held in the past 24 hours"
   },
   {
     "key": "equipment-srd-2024_gloves-of-missile-snaring",
@@ -9672,7 +9954,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_gloves-of-missile-snaring/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Can take a Reaction to reduce the damage by 1d10 plus"
   },
   {
     "key": "equipment-srd-2024_gloves-of-swimming-and-climbing",
@@ -9697,7 +9981,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_gloves-of-swimming-and-climbing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Climb/Swim Speed equals Speed; +5 Athletics"
   },
   {
     "key": "equipment-srd-2024_goggles-of-night",
@@ -9722,7 +10008,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_goggles-of-night/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Darkvision 60 ft; extends existing Darkvision by 60 ft"
   },
   {
     "key": "equipment-srd-2024_grappling-hook",
@@ -9747,7 +10035,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_grappling-hook/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Range",
+    "feature_value": "Throw up to 50 ft; climb rope if hook catches"
   },
   {
     "key": "equipment-srd-2024_greataxe",
@@ -10680,7 +10970,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_handy-haversack/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Two 200-lb side pouches; central pouch holds 500 lb"
   },
   {
     "key": "equipment-srd-2024_hat-of-disguise",
@@ -10705,7 +10997,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_hat-of-disguise/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Can cast the Disguise Self spell"
   },
   {
     "key": "equipment-srd-2024_headband-of-intellect",
@@ -10730,7 +11024,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_headband-of-intellect/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Intelligence becomes 19 while worn"
   },
   {
     "key": "equipment-srd-2024_healers-kit",
@@ -10755,7 +11051,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_healers-kit/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Uses",
+    "feature_value": "10 uses"
   },
   {
     "key": "equipment-srd-2024_heavy-crossbow",
@@ -10888,7 +11186,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_helm-of-brilliance/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Gem-powered light, fire attacks, and fire resistance"
   },
   {
     "key": "equipment-srd-2024_helm-of-comprehending-languages",
@@ -10913,7 +11213,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_helm-of-comprehending-languages/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Cast Comprehend Languages"
   },
   {
     "key": "equipment-srd-2024_helm-of-telepathy",
@@ -10938,7 +11240,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_helm-of-telepathy/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "30-ft telepathy; cast Detect Thoughts or Suggestion"
   },
   {
     "key": "equipment-srd-2024_helm-of-teleportation",
@@ -10963,7 +11267,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_helm-of-teleportation/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "3 charges; cast Teleport"
   },
   {
     "key": "equipment-srd-2024_herbalism-kit",
@@ -10988,7 +11294,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_herbalism-kit/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a plant"
   },
   {
     "key": "equipment-srd-2024_hide-armor",
@@ -12164,7 +12472,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_holy-symbol-amulet/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Spellcasting focus for a Cleric or Paladin"
   },
   {
     "key": "equipment-srd-2024_holy-symbol-emblem",
@@ -12189,7 +12499,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_holy-symbol-emblem/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Spellcasting focus worn on fabric or a Shield"
   },
   {
     "key": "equipment-srd-2024_holy-symbol-reliquary",
@@ -12214,7 +12526,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_holy-symbol-reliquary/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Spellcasting focus held in hand"
   },
   {
     "key": "equipment-srd-2024_holy-water",
@@ -12264,7 +12578,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_horn-of-blasting/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "30-ft cone; DC 15 Con or 5d8 Thunder damage"
   },
   {
     "key": "equipment-srd-2024_horn-of-valhalla",
@@ -12289,7 +12605,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_horn-of-valhalla/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Summon warrior spirits for up to 1 hour"
   },
   {
     "key": "equipment-srd-2024_horse-draft",
@@ -12314,7 +12632,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_horse-draft/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A strong horse bred for pulling heavy loads"
   },
   {
     "key": "equipment-srd-2024_horse-riding",
@@ -12339,7 +12659,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_horse-riding/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A horse trained for riding and carrying moderate loads"
   },
   {
     "key": "equipment-srd-2024_horseshoes-of-speed",
@@ -12364,7 +12686,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_horseshoes-of-speed/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "All four shoes increase mount Speed by 30 ft"
   },
   {
     "key": "equipment-srd-2024_horseshoes-of-a-zephyr",
@@ -12389,7 +12713,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_horseshoes-of-a-zephyr/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Floats 4 in above surfaces; no tracks, ignores terrain"
   },
   {
     "key": "equipment-srd-2024_hunting-trap",
@@ -12414,7 +12740,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_hunting-trap/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "DC 13 Dex or 1d4 piercing and Speed 0"
   },
   {
     "key": "equipment-srd-2024_immovable-rod",
@@ -12439,7 +12767,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_immovable-rod/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Locks in place; supports up to 8,000 lb"
   },
   {
     "key": "equipment-srd-2024_ink",
@@ -12464,7 +12794,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_ink/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "1 oz writes about 500 pages"
   },
   {
     "key": "equipment-srd-2024_ink-pen",
@@ -12489,7 +12821,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_ink-pen/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Using Ink, an Ink Pen is used to write or draw"
   },
   {
     "key": "equipment-srd-2024_instant-fortress",
@@ -12514,7 +12848,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_instant-fortress/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Command word raises/retracts tower (only when empty)"
   },
   {
     "key": "equipment-srd-2024_ioun-stone",
@@ -12539,7 +12875,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_ioun-stone/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Orbits your head and grants its type-specific benefit"
   },
   {
     "key": "equipment-srd-2024_iron-bands",
@@ -12564,7 +12902,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_iron-bands/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "On hit, restrain a Huge-or-smaller creature"
   },
   {
     "key": "equipment-srd-2024_iron-flask",
@@ -12589,7 +12929,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_iron-flask/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Empty flask can trap an extraplanar target (DC 17 Wis)"
   },
   {
     "key": "equipment-srd-2024_javelin",
@@ -12747,7 +13089,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_jewelers-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Discern a gem's value"
   },
   {
     "key": "equipment-srd-2024_jug",
@@ -12772,7 +13116,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_jug/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "A Jug holds up to 1 gallon"
   },
   {
     "key": "equipment-srd-2024_keelboat",
@@ -12797,7 +13143,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_keelboat/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A small riverboat with a keel"
   },
   {
     "key": "equipment-srd-2024_ladder",
@@ -12822,7 +13170,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_ladder/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "A Ladder is 10 feet tall"
   },
   {
     "key": "equipment-srd-2024_lamp",
@@ -12847,7 +13197,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_lamp/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Light",
+    "feature_value": "Bright light 15 ft; dim light 30 ft farther"
   },
   {
     "key": "equipment-srd-2024_lance",
@@ -12980,7 +13332,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_lantern-of-revealing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Bright light reveals invisible creatures and objects"
   },
   {
     "key": "equipment-srd-2024_lantern-bullseye",
@@ -13005,7 +13359,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_lantern-bullseye/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Light",
+    "feature_value": "Bright light 60-ft cone; dim light 60 ft farther"
   },
   {
     "key": "equipment-srd-2024_lantern-hooded",
@@ -13030,7 +13386,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_lantern-hooded/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Light",
+    "feature_value": "Bright light 30-ft radius; hood dims to 5 ft"
   },
   {
     "key": "equipment-srd-2024_leather-armor",
@@ -13155,7 +13513,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_leatherworkers-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Add a design to a leather item"
   },
   {
     "key": "equipment-srd-2024_light-crossbow",
@@ -13396,7 +13756,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_lock/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Pick without key: DC 15 Sleight of Hand with tools"
   },
   {
     "key": "equipment-srd-2024_longbow",
@@ -13529,7 +13891,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_longship/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A swift ship designed for raiding and exploration"
   },
   {
     "key": "equipment-srd-2024_longsword",
@@ -14115,7 +14479,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_magnifying-glass/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "A Magnifying Glass grants Advantage on any ability"
   },
   {
     "key": "equipment-srd-2024_manacles",
@@ -14140,7 +14506,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_manacles/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Bind Small/Medium; fixed chain restrains; escape DC 20"
   },
   {
     "key": "equipment-srd-2024_mantle-of-spell-resistance",
@@ -14165,7 +14533,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_mantle-of-spell-resistance/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Have Advantage on saving throws against spells while"
   },
   {
     "key": "equipment-srd-2024_manual-of-bodily-health",
@@ -14190,7 +14560,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_manual-of-bodily-health/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "After study, Constitution +2 (max 30)"
   },
   {
     "key": "equipment-srd-2024_manual-of-gainful-exercise",
@@ -14215,7 +14587,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_manual-of-gainful-exercise/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "After study, Strength +2 (max 30)"
   },
   {
     "key": "equipment-srd-2024_manual-of-golems",
@@ -14240,7 +14614,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_manual-of-golems/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Instructions to create and control a golem"
   },
   {
     "key": "equipment-srd-2024_manual-of-quickness-of-action",
@@ -14265,7 +14641,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_manual-of-quickness-of-action/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "After study, Dexterity +2 (max 30)"
   },
   {
     "key": "equipment-srd-2024_map",
@@ -14290,7 +14668,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_map/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "+5 Survival checks to navigate mapped area"
   },
   {
     "key": "equipment-srd-2024_marvelous-pigments",
@@ -14315,7 +14695,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_marvelous-pigments/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Paint real objects in a 20-ft cube; up to 500 GP total"
   },
   {
     "key": "equipment-srd-2024_masons-tools",
@@ -14340,7 +14722,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_masons-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Chisel a symbol or hole in stone"
   },
   {
     "key": "equipment-srd-2024_mastiff",
@@ -14365,7 +14749,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_mastiff/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A large dog trained for combat and carrying small loads"
   },
   {
     "key": "equipment-srd-2024_maul",
@@ -14498,7 +14884,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_medallion-of-thoughts/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "5 charges; cast Detect Thoughts (DC 13)"
   },
   {
     "key": "equipment-srd-2024_mirror",
@@ -14523,7 +14911,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_mirror/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Peek around corners or reflect light as a signal"
   },
   {
     "key": "equipment-srd-2024_mirror-of-life-trapping",
@@ -14548,7 +14938,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_mirror-of-life-trapping/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Trap creatures who fail DC 15 Charisma within 30 ft"
   },
   {
     "key": "equipment-srd-2024_mithral-armor-breastplate",
@@ -14881,7 +15273,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_mule/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Sturdy mount with carrying capacity"
   },
   {
     "key": "equipment-srd-2024_musical-instrument-bagpipes",
@@ -14906,7 +15300,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_musical-instrument-bagpipes/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a musical piece"
   },
   {
     "key": "equipment-srd-2024_musical-instrument-drum",
@@ -14931,7 +15327,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_musical-instrument-drum/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a musical piece"
   },
   {
     "key": "equipment-srd-2024_musical-instrument-dulcimer",
@@ -14956,7 +15354,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_musical-instrument-dulcimer/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a musical piece"
   },
   {
     "key": "equipment-srd-2024_musical-instrument-flute",
@@ -14981,7 +15381,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_musical-instrument-flute/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a musical piece"
   },
   {
     "key": "equipment-srd-2024_musical-instrument-horn",
@@ -15006,7 +15408,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_musical-instrument-horn/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a musical piece"
   },
   {
     "key": "equipment-srd-2024_musical-instrument-lute",
@@ -15031,7 +15435,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_musical-instrument-lute/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a musical piece"
   },
   {
     "key": "equipment-srd-2024_musical-instrument-lyre",
@@ -15056,7 +15462,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_musical-instrument-lyre/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a musical piece"
   },
   {
     "key": "equipment-srd-2024_musical-instrument-pan-flute",
@@ -15081,7 +15489,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_musical-instrument-pan-flute/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a musical piece"
   },
   {
     "key": "equipment-srd-2024_musical-instrument-shawm",
@@ -15106,7 +15516,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_musical-instrument-shawm/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a musical piece"
   },
   {
     "key": "equipment-srd-2024_musical-instrument-viol",
@@ -15131,7 +15543,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_musical-instrument-viol/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Identify a musical piece"
   },
   {
     "key": "equipment-srd-2024_musket",
@@ -15264,7 +15678,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_mysterious-deck/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Declare draws; each card has a magical effect"
   },
   {
     "key": "equipment-srd-2024_navigators-tools",
@@ -15289,7 +15705,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_navigators-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Plot a course, or determine position"
   },
   {
     "key": "equipment-srd-2024_necklace-of-adaptation",
@@ -15314,7 +15732,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_necklace-of-adaptation/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Can breathe normally in any environment"
   },
   {
     "key": "equipment-srd-2024_necklace-of-fireballs",
@@ -15339,7 +15759,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_necklace-of-fireballs/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Throw a bead to cast Fireball (DC 15)"
   },
   {
     "key": "equipment-srd-2024_necklace-of-prayer-beads",
@@ -15364,7 +15786,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_necklace-of-prayer-beads/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Cast spells from 1d4+2 magic beads"
   },
   {
     "key": "equipment-srd-2024_needles-50",
@@ -15389,7 +15813,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_needles-50/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Ammunition for weapons that use needles"
   },
   {
     "key": "equipment-srd-2024_net",
@@ -16544,7 +16970,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_oil-of-etherealness/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Duration",
+    "feature_value": "Become Ethereal for 1 hour"
   },
   {
     "key": "equipment-srd-2024_oil-of-sharpness",
@@ -16569,7 +16997,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_oil-of-sharpness/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Coat weapon/ammo for +3 bonus to attacks and damage"
   },
   {
     "key": "equipment-srd-2024_oil-of-slipperiness",
@@ -16594,7 +17024,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_oil-of-slipperiness/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Duration",
+    "feature_value": "Freedom of Movement for 8 hours"
   },
   {
     "key": "equipment-srd-2024_padded-armor",
@@ -16719,7 +17151,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_painters-supplies/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Paint a recognizable image of something you've seen"
   },
   {
     "key": "equipment-srd-2024_paper",
@@ -16744,7 +17178,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_paper/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "One sheet of Paper can hold about 250 handwritten words"
   },
   {
     "key": "equipment-srd-2024_parchment",
@@ -16769,7 +17205,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_parchment/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "One sheet of Parchment can hold about 250 handwritten"
   },
   {
     "key": "equipment-srd-2024_pearl-of-power",
@@ -16794,7 +17232,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_pearl-of-power/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Regain one expended spell slot of level 3 or lower"
   },
   {
     "key": "equipment-srd-2024_perfume",
@@ -16819,7 +17259,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_perfume/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Persuasion Advantage vs. Indifferent Humanoids (1 hour)"
   },
   {
     "key": "equipment-srd-2024_periapt-of-health",
@@ -16844,7 +17286,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_periapt-of-health/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Healing",
+    "feature_value": "Use Magic action: regain 2d4 + 2 Hit Points"
   },
   {
     "key": "equipment-srd-2024_periapt-of-proof-against-poison",
@@ -16869,7 +17313,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_periapt-of-proof-against-poison/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Have Immunity to the Poisoned condition"
   },
   {
     "key": "equipment-srd-2024_periapt-of-wound-closure",
@@ -16894,7 +17340,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_periapt-of-wound-closure/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Death saves ?9 become 10; double Hit Dice healing"
   },
   {
     "key": "equipment-srd-2024_philter-of-love",
@@ -16919,7 +17367,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_philter-of-love/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Charm the next creature seen within 10 minutes (1 hour)"
   },
   {
     "key": "equipment-srd-2024_pike",
@@ -17052,7 +17502,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_pipes-of-haunting/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Spend charge: creatures within 30 ft save or Frightened"
   },
   {
     "key": "equipment-srd-2024_pipes-of-the-sewers",
@@ -17077,7 +17529,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_pipes-of-the-sewers/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Call rat swarms; ordinary rats are Indifferent to you"
   },
   {
     "key": "equipment-srd-2024_pistol",
@@ -17335,7 +17789,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_poison-basic/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Coat weapon/ammo; next hit deals +1d4 Poison"
   },
   {
     "key": "equipment-srd-2024_poisoners-kit",
@@ -17360,7 +17816,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_poisoners-kit/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Detect a poisoned object"
   },
   {
     "key": "equipment-srd-2024_pole",
@@ -17385,7 +17843,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_pole/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Reach 10 ft; Advantage on checks to vault-jump"
   },
   {
     "key": "equipment-srd-2024_pony",
@@ -17410,7 +17870,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_pony/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A small horse suitable for smaller riders"
   },
   {
     "key": "equipment-srd-2024_portable-hole",
@@ -17435,7 +17897,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_portable-hole/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Opens a 10-ft-deep extradimensional hole"
   },
   {
     "key": "equipment-srd-2024_pot-iron",
@@ -17460,7 +17924,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_pot-iron/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "An Iron Pot holds up to 1 gallon"
   },
   {
     "key": "equipment-srd-2024_potion-of-animal-friendship",
@@ -17485,7 +17951,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-animal-friendship/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Can cast the level 3 version of the Animal Friendship"
   },
   {
     "key": "equipment-srd-2024_potion-of-clairvoyance",
@@ -17510,7 +17978,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-clairvoyance/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Gain the effect of the Clairvoyance spell"
   },
   {
     "key": "equipment-srd-2024_potion-of-climbing",
@@ -17535,7 +18005,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-climbing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Gain a Climb Speed equal to your Speed for 1 hour"
   },
   {
     "key": "equipment-srd-2024_potion-of-diminution",
@@ -17560,7 +18032,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-diminution/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Gain the \"reduce\" effect of the Enlarge/Reduce spell"
   },
   {
     "key": "equipment-srd-2024_potion-of-flying",
@@ -17585,7 +18059,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-flying/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Gain a Fly Speed equal to your Speed for 1 hour"
   },
   {
     "key": "equipment-srd-2024_potion-of-gaseous-form",
@@ -17610,7 +18086,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-gaseous-form/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Duration",
+    "feature_value": "Gain the effect of the Gaseous Form spell for 1 hour"
   },
   {
     "key": "equipment-srd-2024_potion-of-giant-strength",
@@ -17635,7 +18113,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_potion-of-giant-strength/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Strength becomes 21?29 for 1 hour, by giant type"
   },
   {
     "key": "equipment-srd-2024_potion-of-growth",
@@ -17660,7 +18140,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-growth/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Gain the \"enlarge\" effect of the Enlarge/Reduce spell"
   },
   {
     "key": "equipment-srd-2024_potion-of-healing",
@@ -17685,7 +18167,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_potion-of-healing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Healing",
+    "feature_value": "restore 2d4+2 HP"
   },
   {
     "key": "equipment-srd-2024_potion-of-heroism",
@@ -17710,7 +18194,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-heroism/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "10 temporary HP and Bless for 1 hour"
   },
   {
     "key": "equipment-srd-2024_potion-of-invisibility",
@@ -17735,7 +18221,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-invisibility/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Duration",
+    "feature_value": "Have the Invisible condition for 1 hour"
   },
   {
     "key": "equipment-srd-2024_potion-of-mind-reading",
@@ -17760,7 +18248,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-mind-reading/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Gain the effect of the Detect Thoughts spell for 10"
   },
   {
     "key": "equipment-srd-2024_potion-of-poison",
@@ -17785,7 +18275,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-poison/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "4d6 Poison damage; failed DC 13 Con means Poisoned"
   },
   {
     "key": "equipment-srd-2024_potion-of-resistance",
@@ -17810,7 +18302,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-resistance/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Duration",
+    "feature_value": "Have Resistance to one type of damage for 1 hour"
   },
   {
     "key": "equipment-srd-2024_potion-of-speed",
@@ -17835,7 +18329,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-speed/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Duration",
+    "feature_value": "Gain the effect of the Haste spell for 1 minute"
   },
   {
     "key": "equipment-srd-2024_potion-of-water-breathing",
@@ -17860,7 +18356,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_potion-of-water-breathing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Duration",
+    "feature_value": "Breathe underwater for 24 hours"
   },
   {
     "key": "equipment-srd-2024_potions-of-healing",
@@ -17885,7 +18383,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_potions-of-healing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Healing",
+    "feature_value": "Restore 2d4+2 to 10d4+20 HP by rarity"
   },
   {
     "key": "equipment-srd-2024_potters-tools",
@@ -17910,7 +18410,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_potters-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Discern what a ceramic object held in the past 24 hours"
   },
   {
     "key": "equipment-srd-2024_pouch",
@@ -17935,7 +18437,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_pouch/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Holds up to 6 lb; 1/5 cubic foot"
   },
   {
     "key": "equipment-srd-2024_priests-pack",
@@ -17960,7 +18464,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_priests-pack/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Contents",
+    "feature_value": "Backpack, Blanket, Holy Water, Lamp"
   },
   {
     "key": "equipment-srd-2024_quarterstaff",
@@ -18093,7 +18599,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_quiver/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Holds up to 20 Arrows"
   },
   {
     "key": "equipment-srd-2024_ram-portable",
@@ -18118,7 +18626,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_ram-portable/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "+4 to break a door; helper grants Advantage"
   },
   {
     "key": "equipment-srd-2024_rapier",
@@ -18305,7 +18815,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_rations/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Travel-ready food; see Malnutrition rules if unfed"
   },
   {
     "key": "equipment-srd-2024_ring-mail",
@@ -18430,7 +18942,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-animal-influence/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "3 charges; cast animal-related spells (DC 13)"
   },
   {
     "key": "equipment-srd-2024_ring-of-djinni-summoning",
@@ -18455,7 +18969,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-djinni-summoning/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Summon a Djinni for up to 1 hour (120-ft placement)"
   },
   {
     "key": "equipment-srd-2024_ring-of-elemental-command",
@@ -18480,7 +18996,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-elemental-command/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Elemental-focused powers; 5 charges for linked spells"
   },
   {
     "key": "equipment-srd-2024_ring-of-evasion",
@@ -18505,7 +19023,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-evasion/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "Spend charge to turn failed Dex save into success"
   },
   {
     "key": "equipment-srd-2024_ring-of-feather-falling",
@@ -18530,7 +19050,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-feather-falling/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Fall 60 ft per round; take no falling damage"
   },
   {
     "key": "equipment-srd-2024_ring-of-free-action",
@@ -18555,7 +19077,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-free-action/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Ignore terrain; magic can't slow, paralyze, or restrain"
   },
   {
     "key": "equipment-srd-2024_ring-of-invisibility",
@@ -18580,7 +19104,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-invisibility/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Become Invisible until removed or made visible"
   },
   {
     "key": "equipment-srd-2024_ring-of-jumping",
@@ -18605,7 +19131,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-jumping/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Cast Jump on yourself"
   },
   {
     "key": "equipment-srd-2024_ring-of-mind-shielding",
@@ -18630,7 +19158,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-mind-shielding/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Blocks mind-reading magic; telepathy only by consent"
   },
   {
     "key": "equipment-srd-2024_ring-of-protection",
@@ -18655,7 +19185,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-protection/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Gain a +1 bonus to Armor Class"
   },
   {
     "key": "equipment-srd-2024_ring-of-regeneration",
@@ -18680,7 +19212,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-regeneration/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Healing",
+    "feature_value": "Regain 1d6 HP every 10 minutes; regrow lost parts"
   },
   {
     "key": "equipment-srd-2024_ring-of-resistance",
@@ -18705,7 +19239,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-resistance/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Resistance to one damage type"
   },
   {
     "key": "equipment-srd-2024_ring-of-shooting-stars",
@@ -18730,7 +19266,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-shooting-stars/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Light, Faerie Fire, lightning spheres, shooting stars"
   },
   {
     "key": "equipment-srd-2024_ring-of-spell-storing",
@@ -18755,7 +19293,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-spell-storing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Stores up to 5 spell levels"
   },
   {
     "key": "equipment-srd-2024_ring-of-spell-turning",
@@ -18780,7 +19320,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-spell-turning/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Advantage vs. spells; reflect some spells on a save"
   },
   {
     "key": "equipment-srd-2024_ring-of-swimming",
@@ -18805,7 +19347,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-swimming/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Swim Speed 40 ft"
   },
   {
     "key": "equipment-srd-2024_ring-of-telekinesis",
@@ -18830,7 +19374,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-telekinesis/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Can cast Telekinesis from it"
   },
   {
     "key": "equipment-srd-2024_ring-of-three-wishes",
@@ -18855,7 +19401,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-three-wishes/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "3 charges; cast Wish"
   },
   {
     "key": "equipment-srd-2024_ring-of-warmth",
@@ -18880,7 +19428,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-warmth/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Reduce Cold damage by 2d8; withstand extreme cold"
   },
   {
     "key": "equipment-srd-2024_ring-of-water-walking",
@@ -18905,7 +19455,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-water-walking/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Cast Water Walk on yourself"
   },
   {
     "key": "equipment-srd-2024_ring-of-x-ray-vision",
@@ -18930,7 +19482,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-x-ray-vision/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Duration",
+    "feature_value": "X-ray vision 30 ft for 1 minute"
   },
   {
     "key": "equipment-srd-2024_ring-of-the-ram",
@@ -18955,7 +19509,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_ring-of-the-ram/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Ranged spectral ram attack; spend up to 3 charges"
   },
   {
     "key": "equipment-srd-2024_robe",
@@ -18980,7 +19536,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_robe/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "A Robe has vocational or ceremonial significance"
   },
   {
     "key": "equipment-srd-2024_robe-of-eyes",
@@ -19005,7 +19563,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_robe-of-eyes/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Sight Perception Adv.; Darkvision/Truesight 120 ft"
   },
   {
     "key": "equipment-srd-2024_robe-of-scintillating-colors",
@@ -19030,7 +19590,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_robe-of-scintillating-colors/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Dazzle nearby creatures; may stun on failed save"
   },
   {
     "key": "equipment-srd-2024_robe-of-stars",
@@ -19055,7 +19617,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_robe-of-stars/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "+1 saves; stars cast Magic Missile or Plane Shift"
   },
   {
     "key": "equipment-srd-2024_robe-of-useful-items",
@@ -19080,7 +19644,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_robe-of-useful-items/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Detach patches to produce their depicted items"
   },
   {
     "key": "equipment-srd-2024_robe-of-the-archmagi",
@@ -19105,7 +19671,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_robe-of-the-archmagi/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "AC 15+Dex unarmored; magic resistance; spell bonuses"
   },
   {
     "key": "equipment-srd-2024_rod-of-absorption",
@@ -19130,7 +19698,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_rod-of-absorption/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Reaction: absorb a single-target spell into the rod"
   },
   {
     "key": "equipment-srd-2024_rod-of-alertness",
@@ -19155,7 +19725,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_rod-of-alertness/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Advantage on Perception and Initiative; protective aura"
   },
   {
     "key": "equipment-srd-2024_rod-of-lordly-might",
@@ -19180,7 +19752,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_rod-of-lordly-might/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "+3 magic Mace; six buttons and extra powers"
   },
   {
     "key": "equipment-srd-2024_rod-of-rulership",
@@ -19205,7 +19779,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_rod-of-rulership/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "DC 15 Wis or Charmed as trusted leader for 8 hours"
   },
   {
     "key": "equipment-srd-2024_rod-of-security",
@@ -19230,7 +19806,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_rod-of-security/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Transport up to 200 willing creatures to a demiplane"
   },
   {
     "key": "equipment-srd-2024_rope",
@@ -19255,7 +19833,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_rope/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Tie knots (DC 10); bind a qualifying creature"
   },
   {
     "key": "equipment-srd-2024_rope-of-climbing",
@@ -19280,7 +19860,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_rope-of-climbing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "60-ft rope; supports 3,000 lb; moves on command"
   },
   {
     "key": "equipment-srd-2024_rope-of-entanglement",
@@ -19305,7 +19887,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_rope-of-entanglement/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Restrains target within 20 ft on failed DC 15 Dex save"
   },
   {
     "key": "equipment-srd-2024_rowboat",
@@ -19330,7 +19914,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_rowboat/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A small boat propelled by oars"
   },
   {
     "key": "equipment-srd-2024_sack",
@@ -19355,7 +19941,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_sack/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "A Sack holds up to 30 pounds within 1 cubic foot"
   },
   {
     "key": "equipment-srd-2024_saddle-exotic",
@@ -19380,7 +19968,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_saddle-exotic/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Saddle for unusual mounts, including aquatic or flying"
   },
   {
     "key": "equipment-srd-2024_saddle-military",
@@ -19405,7 +19995,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_saddle-military/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Advantage on checks to remain mounted"
   },
   {
     "key": "equipment-srd-2024_saddle-riding",
@@ -19430,7 +20022,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_saddle-riding/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Use",
+    "feature_value": "Standard saddle for riding mounts"
   },
   {
     "key": "equipment-srd-2024_sailing-ship",
@@ -19455,7 +20049,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_sailing-ship/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A large ship propelled by sails"
   },
   {
     "key": "equipment-srd-2024_scale-mail",
@@ -19580,7 +20176,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_scarab-of-protection/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "+1 AC; 12 charges protect against undead/necromancy"
   },
   {
     "key": "equipment-srd-2024_scholars-pack",
@@ -19605,7 +20203,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_scholars-pack/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Contents",
+    "feature_value": "Backpack, Book, Ink, Ink Pen"
   },
   {
     "key": "equipment-srd-2024_scimitar",
@@ -19944,7 +20544,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_shield-of-missile-attraction/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Resistance to ranged weapon damage; curse draws attacks"
   },
   {
     "key": "equipment-srd-2024_shortbow",
@@ -20239,7 +20841,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_shovel/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Dig a 5-ft cube in soil in 1 hour"
   },
   {
     "key": "equipment-srd-2024_sickle",
@@ -20372,7 +20976,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_signal-whistle/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Range",
+    "feature_value": "Audible up to 600 ft"
   },
   {
     "key": "equipment-srd-2024_sled",
@@ -20397,7 +21003,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_sled/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A vehicle designed for travel over snow and ice"
   },
   {
     "key": "equipment-srd-2024_sling",
@@ -20530,7 +21138,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_slippers-of-spider-climbing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Hands-free wall/ceiling climb; Climb Speed equals yours"
   },
   {
     "key": "equipment-srd-2024_smiths-tools",
@@ -20555,7 +21165,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_smiths-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Pry open a door or container"
   },
   {
     "key": "equipment-srd-2024_sovereign-glue",
@@ -20580,7 +21192,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_sovereign-glue/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Permanent bond; 1 oz covers 1 sq ft"
   },
   {
     "key": "equipment-srd-2024_spear",
@@ -20713,7 +21327,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_spell-scroll/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Cast spell without Material components if on your list"
   },
   {
     "key": "equipment-srd-2024_spellguard-shield",
@@ -20738,7 +21354,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_spellguard-shield/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Advantage vs. spells; spell attacks have Disadvantage"
   },
   {
     "key": "equipment-srd-2024_sphere-of-annihilation",
@@ -20763,7 +21381,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_sphere-of-annihilation/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Obliterates matter it passes through"
   },
   {
     "key": "equipment-srd-2024_spikes-iron",
@@ -20788,7 +21408,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_spikes-iron/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Jam a door or anchor a rope/chain"
   },
   {
     "key": "equipment-srd-2024_splint-armor",
@@ -20913,7 +21535,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_spyglass/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Magnifies viewed objects to twice their size"
   },
   {
     "key": "equipment-srd-2024_staff-of-charming",
@@ -20938,7 +21562,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-charming/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "10 charges: cast spells or reflect/resist enchantments"
   },
   {
     "key": "equipment-srd-2024_staff-of-fire",
@@ -20963,7 +21589,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-fire/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Fire resistance; 10 charges for fire spells"
   },
   {
     "key": "equipment-srd-2024_staff-of-frost",
@@ -20988,7 +21616,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-frost/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Cold resistance; 10 charges for cold spells"
   },
   {
     "key": "equipment-srd-2024_staff-of-healing",
@@ -21013,7 +21643,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-healing/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "10 charges for healing spells"
   },
   {
     "key": "equipment-srd-2024_staff-of-power",
@@ -21038,7 +21670,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-power/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "+2 AC, saves, spell attacks; 20 charges"
   },
   {
     "key": "equipment-srd-2024_staff-of-striking",
@@ -21063,7 +21697,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-striking/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "+3 weapon; spend up to 3 charges for +1d6 Force each"
   },
   {
     "key": "equipment-srd-2024_staff-of-swarming-insects",
@@ -21088,7 +21724,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-swarming-insects/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Create 30-ft insect cloud; heavily obscures others"
   },
   {
     "key": "equipment-srd-2024_staff-of-thunder-and-lightning",
@@ -21113,7 +21751,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-thunder-and-lightning/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "+2 weapon; lightning and thunder powers"
   },
   {
     "key": "equipment-srd-2024_staff-of-withering",
@@ -21138,7 +21778,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-withering/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Spend charge on hit for +2d10 Necrotic; Con save"
   },
   {
     "key": "equipment-srd-2024_staff-of-the-magi",
@@ -21163,7 +21805,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-the-magi/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "50 charges; spell absorption and spellcasting"
   },
   {
     "key": "equipment-srd-2024_staff-of-the-python",
@@ -21188,7 +21832,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-the-python/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Transforms into a controlled Giant Constrictor Snake"
   },
   {
     "key": "equipment-srd-2024_staff-of-the-woodlands",
@@ -21213,7 +21859,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_staff-of-the-woodlands/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "+2 weapon; 6 charges for nature spells"
   },
   {
     "key": "equipment-srd-2024_stone-of-controlling-earth-elementals",
@@ -21238,7 +21886,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_stone-of-controlling-earth-elementals/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Summon a commanded Earth Elemental for up to 1 hour"
   },
   {
     "key": "equipment-srd-2024_stone-of-good-luck-luckstone",
@@ -21263,7 +21913,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_stone-of-good-luck-luckstone/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "+1 to ability checks and saving throws"
   },
   {
     "key": "equipment-srd-2024_string",
@@ -21288,7 +21940,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_string/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Can tie a knot in it as a Utilize action"
   },
   {
     "key": "equipment-srd-2024_studded-leather-armor",
@@ -21438,7 +22092,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_talisman-of-pure-good/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Fiends/Undead take 8d6 Radiant; +2 spell attacks"
   },
   {
     "key": "equipment-srd-2024_talisman-of-ultimate-evil",
@@ -21463,7 +22119,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_talisman-of-ultimate-evil/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Non-Fiends/Undead take 8d6 Necrotic; +2 spell atk"
   },
   {
     "key": "equipment-srd-2024_talisman-of-the-sphere",
@@ -21488,7 +22146,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_talisman-of-the-sphere/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "Advantage to control a Sphere; move it farther"
   },
   {
     "key": "equipment-srd-2024_tent",
@@ -21513,7 +22173,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_tent/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Sleeps up to two Small or Medium creatures"
   },
   {
     "key": "equipment-srd-2024_thieves-tools",
@@ -21538,7 +22200,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_thieves-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Pick a lock, or disarm a trap"
   },
   {
     "key": "equipment-srd-2024_tinderbox",
@@ -21563,7 +22227,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_tinderbox/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Light lamps/torches as Bonus Action; other fires: 1 min"
   },
   {
     "key": "equipment-srd-2024_tinkers-tools",
@@ -21588,7 +22254,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_tinkers-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Assemble a Tiny item composed of scrap, which falls"
   },
   {
     "key": "equipment-srd-2024_tome-of-clear-thought",
@@ -21613,7 +22281,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_tome-of-clear-thought/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "After study, Intelligence +2 (max 30)"
   },
   {
     "key": "equipment-srd-2024_tome-of-leadership-and-influence",
@@ -21638,7 +22308,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_tome-of-leadership-and-influence/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "After study, Charisma +2 (max 30)"
   },
   {
     "key": "equipment-srd-2024_tome-of-understanding",
@@ -21663,7 +22335,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_tome-of-understanding/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "After study, Wisdom +2 (max 30)"
   },
   {
     "key": "equipment-srd-2024_torch",
@@ -21846,7 +22520,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_universal-solvent/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Dissolves up to 1 sq ft of adhesive per ounce"
   },
   {
     "key": "equipment-srd-2024_vial",
@@ -21871,7 +22547,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_vial/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "A Vial holds up to 4 ounces"
   },
   {
     "key": "equipment-srd-2024_vicious-battleaxe",
@@ -23030,7 +23708,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_wagon/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "Horse-drawn, four-wheeled heavy-cargo transport"
   },
   {
     "key": "equipment-srd-2024_wand-of-binding",
@@ -23055,7 +23735,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-binding/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "7 charges; cast Hold Monster or Hold Person"
   },
   {
     "key": "equipment-srd-2024_wand-of-enemy-detection",
@@ -23080,7 +23762,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-enemy-detection/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Know nearest Hostile creature direction within 60 ft"
   },
   {
     "key": "equipment-srd-2024_wand-of-fear",
@@ -23105,7 +23789,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-fear/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "7 charges; Command (flee/grovel) or Fear"
   },
   {
     "key": "equipment-srd-2024_wand-of-fireballs",
@@ -23130,7 +23816,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-fireballs/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "7 charges; cast Fireball using up to 3 charges"
   },
   {
     "key": "equipment-srd-2024_wand-of-lightning-bolts",
@@ -23155,7 +23843,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-lightning-bolts/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "7 charges; cast Lightning Bolt using up to 3 charges"
   },
   {
     "key": "equipment-srd-2024_wand-of-magic-detection",
@@ -23180,7 +23870,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-magic-detection/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "3 charges; cast Detect Magic"
   },
   {
     "key": "equipment-srd-2024_wand-of-magic-missiles",
@@ -23205,7 +23897,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-magic-missiles/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "7 charges; cast Magic Missile using up to 3 charges"
   },
   {
     "key": "equipment-srd-2024_wand-of-paralysis",
@@ -23230,7 +23924,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-paralysis/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "DC 15 Con or Paralyzed for 1 minute"
   },
   {
     "key": "equipment-srd-2024_wand-of-polymorph",
@@ -23255,7 +23951,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-polymorph/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "7 charges; cast Polymorph (save DC 15)"
   },
   {
     "key": "equipment-srd-2024_wand-of-secrets",
@@ -23280,7 +23978,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-secrets/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Detects nearest secret door or trap within 60 ft"
   },
   {
     "key": "equipment-srd-2024_wand-of-web",
@@ -23305,7 +24005,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-web/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "7 charges: Command (flee/grovel) or 60-ft Cone Fear"
   },
   {
     "key": "equipment-srd-2024_wand-of-wonder",
@@ -23330,7 +24032,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-wonder/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "7 charges; random effect within 120 ft"
   },
   {
     "key": "equipment-srd-2024_wand-of-the-war-mage-plus-1",
@@ -23355,7 +24059,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-the-war-mage-plus-1/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "+1 spell attacks; ignore Half Cover"
   },
   {
     "key": "equipment-srd-2024_wand-of-the-war-mage-plus-2",
@@ -23380,7 +24086,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-the-war-mage-plus-2/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "+2 spell attacks; ignore Half Cover"
   },
   {
     "key": "equipment-srd-2024_wand-of-the-war-mage-plus-3",
@@ -23405,7 +24113,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wand-of-the-war-mage-plus-3/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Benefit",
+    "feature_value": "+3 spell attacks; ignore Half Cover"
   },
   {
     "key": "equipment-srd-2024_war-pick",
@@ -23646,7 +24356,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_warhorse/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A horse trained for combat and carrying heavy loads"
   },
   {
     "key": "equipment-srd-2024_warship",
@@ -23671,7 +24383,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_warship/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Role",
+    "feature_value": "A heavily armed ship designed for naval combat"
   },
   {
     "key": "equipment-srd-2024_waterskin",
@@ -23696,7 +24410,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_waterskin/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Capacity",
+    "feature_value": "Holds up to 4 pints"
   },
   {
     "key": "equipment-srd-2024_weapon-of-warning-battleaxe",
@@ -24747,7 +25463,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_weavers-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Mend a tear in clothing, or sew a Tiny design"
   },
   {
     "key": "equipment-srd-2024_well-of-many-worlds",
@@ -24772,7 +25490,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_well-of-many-worlds/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Creates a two-way portal to another world or plane"
   },
   {
     "key": "equipment-srd-2024_whip",
@@ -24905,7 +25625,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wind-fan/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Effect",
+    "feature_value": "Cast Gust of Wind; repeated use may break the fan"
   },
   {
     "key": "equipment-srd-2024_winged-boots",
@@ -24930,7 +25652,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_winged-boots/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Charges",
+    "feature_value": "4 charges; fly 30 ft for 1 hour per charge"
   },
   {
     "key": "equipment-srd-2024_wings-of-flying",
@@ -24955,7 +25679,9 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/magicitems/srd-2024_wings-of-flying/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Speed",
+    "feature_value": "Fly Speed 60 ft for up to 1 hour"
   },
   {
     "key": "equipment-srd-2024_woodcarvers-tools",
@@ -24980,6 +25706,8 @@
       "name": "SRD 5.2",
       "url": "https://api.open5e.com/v2/items/srd-2024_woodcarvers-tools/",
       "license": "CC BY 4.0"
-    }
+    },
+    "feature_label": "Utility",
+    "feature_value": "Carve a pattern in wood"
   }
 ]

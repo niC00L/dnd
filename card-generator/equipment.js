@@ -84,8 +84,31 @@ function equipmentDamage(card) {
     return versatile ? `${card.damage_roll} (${versatile[1]})` : card.damage_roll;
 }
 
+function equipmentFooter(card) {
+    if (card.kind === "weapon") return ["Weapon", equipmentCategory(card)];
+    const category = card.category.trim();
+    const explicit = /^(light|medium|heavy) armor$/i.exec(category);
+    if (explicit) return ["Armor", titleCase(explicit[1].toLowerCase())];
+    if (/^shield$/i.test(category)) return ["Armor", "Shield"];
+    if (/^armor$/i.test(category)) {
+        const name = card.name;
+        if (/\bshield\b/i.test(name)) return ["Armor", "Shield"];
+        if (/\b(padded|leather)\b/i.test(name)) return ["Armor", "Light"];
+        if (/\b(breastplate|chain shirt|half plate|hide armor|scale mail)\b/i.test(name)) return ["Armor", "Medium"];
+        if (/\b(chain mail|plate|ring mail|splint|armor of invulnerability)\b/i.test(name)) return ["Armor", "Heavy"];
+        return ["Armor", ""];
+    }
+    return ["Item", equipmentCategory(card)];
+}
+
 function equipmentArmorClass(card) {
     return card.armor_class.replace(/\s+modifier\b/gi, "");
+}
+
+function itemPrimaryStat(card) {
+    return card.armor_class
+        ? ["Armor Class", equipmentArmorClass(card)]
+        : [card.feature_label?.trim() || "Feature", card.feature_value?.trim() || "See description"];
 }
 
 function equipmentStats(card) {
@@ -99,7 +122,7 @@ function equipmentStats(card) {
             ["Cost", card.cost || "?"]
         ]
         : [
-            ["Armor Class", equipmentArmorClass(card) || "N/A"],
+            itemPrimaryStat(card),
             ["Weight", card.weight || "Not listed"],
             ["Cost", card.cost || "?"],
             ...(equipmentProperties(card) ? [["Properties", card.properties]] : [])
@@ -198,11 +221,15 @@ function buildEquipmentCard(card, part) {
     price.title = coin.label;
     element.querySelector(".equipment-coin-amount").textContent = coin.amount;
     const damage = element.querySelector(".equipment-damage");
-    damage.hidden = card.kind === "item" && !card.armor_class;
-    damage.querySelector("span").textContent = card.kind === "weapon" ? card.damage_types.map(titleCase).join(" / ") || "Damage" : card.armor_class ? "Armor Class" : card.rarity;
-    damage.querySelector("strong").textContent = card.kind === "weapon"
-        ? card.damage_roll ? `${equipmentDamage(card)} +${equipmentAbility(card)}` : "See text"
-        : equipmentArmorClass(card) || (card.attunement ? "Attunement" : card.category);
+    const [label, value] = card.kind === "weapon"
+        ? [card.damage_types.map(titleCase).join(" / ") || "Damage",
+            card.damage_roll ? `${equipmentDamage(card)} +${equipmentAbility(card)}` : "See text"]
+        : itemPrimaryStat(card);
+    const featured = card.kind === "item" && !card.armor_class && Boolean(card.feature_value?.trim());
+    damage.hidden = card.kind === "item" && !card.armor_class && !featured;
+    damage.classList.toggle("equipment-featured-stat", featured);
+    damage.querySelector("span").textContent = label;
+    damage.querySelector("strong").textContent = value;
     if (card.kind !== "weapon" && card.armor_class) {
         damage.classList.add("equipment-armor-class");
         damage.setAttribute("aria-label", `Armor Class: ${card.armor_class}`);
@@ -224,8 +251,9 @@ function buildEquipmentCard(card, part) {
         || /\bThrown\s*\((?:Range\s+)?([^)]*)\)/i.exec(card.properties)?.[1] || "See text";
     range.hidden = !/\bThrown\b/i.test(card.properties);
     renderDescription(element.querySelector(".card-description"), part.description);
-    element.querySelector(".equipment-footer strong").textContent = card.kind === "weapon" ? "WEAPON" : "ITEM";
-    element.querySelector(".equipment-category").textContent = equipmentCategory(card);
+    const [kind, category] = equipmentFooter(card);
+    element.querySelector(".equipment-footer strong").textContent = kind.toUpperCase();
+    element.querySelector(".equipment-category").textContent = category;
     return element;
 }
 
@@ -241,8 +269,9 @@ function buildEquipmentBack(card, part) {
     element.classList.toggle("is-very-dense", part.description.length > 340);
     appendEquipmentStats(element.querySelector(".equipment-back-stats"), card);
     renderDescription(element.querySelector(".card-description"), part.description);
-    element.querySelector(".equipment-back-footer strong").textContent = card.kind === "weapon" ? "Weapon" : "Item";
-    element.querySelector(".equipment-back-footer span").textContent = equipmentCategory(card);
+    const [kind, category] = equipmentFooter(card);
+    element.querySelector(".equipment-back-footer strong").textContent = kind;
+    element.querySelector(".equipment-back-footer span").textContent = category;
     return element;
 }
 
@@ -254,6 +283,8 @@ function isCustomEquipment(card) {
         && card.desc.trim().length > 0 && card.desc.length <= 20000
         && ["category", "cost", "weight", "damage_roll", "range_text", "properties", "mastery", "armor_class", "weapon_type"]
             .every(field => card[field].length <= 300)
+        && (card.feature_label === undefined || (typeof card.feature_label === "string" && card.feature_label.length <= 60))
+        && (card.feature_value === undefined || (typeof card.feature_value === "string" && card.feature_value.length <= 300))
         && EQUIPMENT_RARITIES.includes(card.rarity)
         && typeof card.magic === "boolean" && typeof card.attunement === "boolean"
         && Array.isArray(card.damage_types) && card.damage_types.every(type => DAMAGE_ICONS.has(type))
@@ -267,7 +298,10 @@ async function loadEquipment() {
     if (!response.ok) throw new Error(`Equipment data request failed (${response.status}).`);
     const cards = await response.json();
     if (!Array.isArray(cards) || !cards.length || !cards.every(card =>
-        isCustomEquipment({ ...card, key: `custom-${card.key}` }) && card.source?.license === "CC BY 4.0")) {
+        isCustomEquipment({ ...card, key: `custom-${card.key}` })
+        && card.source?.license === "CC BY 4.0"
+        && (card.kind !== "item" || card.armor_class
+            || (card.feature_label?.trim() && card.feature_value?.trim())))) {
         throw new Error("The built-in equipment data is invalid.");
     }
     const customResponse = await fetch("./data/custom-equipment.json");
@@ -299,8 +333,8 @@ function openEquipmentEditor(card = null) {
         ? `${equipmentEditorKey ? "Edit" : "Customize"} ${card.name}` : "New custom equipment";
     if (card) {
         for (const name of ["name", "kind", "category", "rarity", "cost", "weight", "damage_roll",
-            "range_text", "properties", "mastery", "armor_class", "weapon_type", "desc", "image"]) {
-            form.elements[name].value = card[name];
+            "range_text", "properties", "mastery", "armor_class", "weapon_type", "feature_label", "feature_value", "desc", "image"]) {
+            form.elements[name].value = card[name] || "";
         }
         const damageTypes = new Set(card.damage_types);
         for (const option of form.elements.damage_type.options) option.selected = damageTypes.has(option.value);
@@ -320,7 +354,7 @@ function readEquipmentForm() {
     const fields = form.elements;
     const card = { key: equipmentEditorKey || "custom-preview", image_data: equipmentImageData };
     for (const name of ["name", "kind", "category", "rarity", "cost", "weight", "damage_roll",
-        "range_text", "properties", "mastery", "armor_class", "weapon_type", "desc", "image"]) {
+        "range_text", "properties", "mastery", "armor_class", "weapon_type", "feature_label", "feature_value", "desc", "image"]) {
         card[name] = fields[name].value.trim();
     }
     card.magic = card.rarity !== "Mundane";
@@ -337,6 +371,9 @@ function updateEquipmentPreview() {
     renderEditorPreview(root, card);
     document.querySelector("#equipment-form").querySelectorAll("[data-weapon-field]").forEach(label => {
         label.hidden = card.kind !== "weapon";
+    });
+    document.querySelector("#equipment-form").querySelectorAll("[data-item-field]").forEach(label => {
+        label.hidden = card.kind !== "item";
     });
 }
 
